@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-arch_jetcatr" width="48mm" height="24mm"
+     viewBox="0 0 48 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>JetCat P200-SX archival</title>
+  <desc>Flat archival 2D drawing of the JetCat P200-SX microturbojet, side view, intake at the left. Microturbojet with a silver casing, purple anodised intake ring and front starter, stands for the JetCat P200-SX, side elevation with the intake on the left. View: front elevation, flat archival 2D. Artboard 48 x 24 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>JetCat P200-SX archival</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Flat archival 2D drawing of the JetCat P200-SX microturbojet, side view, intake at the left. Microturbojet with a silver casing, purple anodised intake ring and front starter, stands for the JetCat P200-SX, side elevation with the intake on the left. View: front elevation, flat archival 2D. Artboard 48 x 24 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>teardown photos, CAD/JetCat P200-SX (older engine)/Pics and Videos</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>16 Instruments (archival 2D)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><g xmlns="http://www.w3.org/2000/svg" id="arch-jetcatr-jetcatra" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.316 10.056 L9.838 5.655 L9.838 18.345 L5.316 13.944 Z" fill="#73777B" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="5.316" y="11.46" width="3.834" height="1.08" fill="#4A4D50" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="8.88" y="10.852" width="0.959" height="2.295" rx="0.15" fill="#76528C" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="9.352" y1="10.852" x2="9.352" y2="13.148" stroke="#1A1A1A" stroke-width="0.18" />
+    <path d="M5.316 10.056 L9.838 5.655 L9.838 6.532 L5.316 10.582 Z" fill="#36383B" stroke="#1A1A1A" stroke-width="0.3" />
+    <path d="M5.316 13.944 L9.838 18.345 L9.838 17.468 L5.316 13.418 Z" fill="#36383B" stroke="#1A1A1A" stroke-width="0.3" />
+    <path d="M2.13 10.299 L2.373 10.056 L5.316 10.056 L5.316 13.944 L2.373 13.944 L2.13 13.701 Z" fill="#36383B" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="2.94" y1="10.056" x2="2.94" y2="13.944" stroke="#1A1A1A" stroke-width="0.18" />
+    <path d="M9.838 5.655 H10.149 C10.311 6.6 10.703 6.91 11.27 6.91 H12.998 V17.09 H11.27 C10.703 17.09 10.311 17.4 10.149 18.345 H9.838 Z" fill="#76528C" stroke="#1A1A1A" stroke-width="0.3" />
+    <circle cx="12.188" cy="8.355" r="0.26" fill="#C8CCD0" />
+    <circle cx="12.188" cy="10.785" r="0.26" fill="#C8CCD0" />
+    <circle cx="12.188" cy="13.215" r="0.26" fill="#C8CCD0" />
+    <circle cx="12.188" cy="15.645" r="0.26" fill="#C8CCD0" />
+    <rect x="11.985" y="19.236" width="2.363" height="0.972" fill="#C8CCD0" stroke="#1A1A1A" stroke-width="0.3" />
+    <rect x="10.662" y="19.02" width="1.323" height="1.404" rx="0.15" fill="#B3B8BD" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="10.812" y1="19.371" x2="11.835" y2="19.371" stroke="#1A1A1A" stroke-width="0.18" />
+    <line x1="10.812" y1="20.073" x2="11.835" y2="20.073" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="12.998" y="3.63" width="0.229" height="16.74" fill="#AAB0B6" stroke="#1A1A1A" stroke-width="0.3" />
+    <rect x="13.227" y="5.83" width="1.12" height="12.339" fill="#AAB0B6" stroke="#1A1A1A" stroke-width="0.3" />
+    <path d="M14.348 3.225 H33.045 Q34.301 3.225 34.301 4.615 V19.385 Q34.301 20.775 33.045 20.775 H14.348 Z" fill="#C8CCD0" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="15.09" y1="3.225" x2="15.09" y2="20.775" stroke="#1A1A1A" stroke-width="0.18" />
+    <circle cx="14.712" cy="5.25" r="0.22" fill="#7D8288" />
+    <circle cx="14.712" cy="9.705" r="0.22" fill="#7D8288" />
+    <circle cx="14.712" cy="14.295" r="0.22" fill="#7D8288" />
+    <circle cx="14.712" cy="18.75" r="0.22" fill="#7D8288" />
+    <circle cx="33.653" cy="6.6" r="0.22" fill="#7D8288" />
+    <circle cx="33.653" cy="12" r="0.22" fill="#7D8288" />
+    <circle cx="33.653" cy="17.4" r="0.22" fill="#7D8288" />
+    <rect x="17.505" y="20.575" width="3" height="0.925" rx="0.15" fill="#9298A0" stroke="#1A1A1A" stroke-width="0.3" />
+    <rect x="17.105" y="21.5" width="3.8" height="0.5" rx="0.1" fill="#6E747B" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="18.195" y="3.022" width="1.62" height="17.955" rx="0.15" fill="#B9BEC3" stroke="#1A1A1A" stroke-width="0.3" />
+    <circle cx="19.005" cy="21.527" r="0.22" fill="#5A5F65" />
+    <rect x="27.63" y="20.575" width="3" height="0.925" rx="0.15" fill="#9298A0" stroke="#1A1A1A" stroke-width="0.3" />
+    <rect x="27.23" y="21.5" width="3.8" height="0.5" rx="0.1" fill="#6E747B" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="28.32" y="3.022" width="1.62" height="17.955" rx="0.15" fill="#B9BEC3" stroke="#1A1A1A" stroke-width="0.3" />
+    <circle cx="29.13" cy="21.527" r="0.22" fill="#5A5F65" />
+    <rect x="34.301" y="4.615" width="0.391" height="14.769" rx="0.12" fill="#9A8668" stroke="#1A1A1A" stroke-width="0.3" />
+    <path d="M34.692 5.965 L36.42 6.33 L45.87 7.95 V16.05 L36.42 17.67 L34.692 18.035 Z" fill="#6C6863" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="36.42" y1="6.33" x2="36.42" y2="17.67" stroke="#1A1A1A" stroke-width="0.18" />
+    <line x1="45.128" y1="7.815" x2="45.128" y2="16.185" stroke="#1A1A1A" stroke-width="0.18" />
+  </g>
+</g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="45.67px" height="50.50px" viewBox="6.142 5.563 11.418 12.625">
+<title>Young soot brown carbon N = 5</title>
+<desc>Young soot (brown carbon) aggregate of 5 primaries from the particle-resolved soot model (Carbone ethylene flame, 40 to 50 ms), brown shaded spheres</desc>
+<circle cx="8.889" cy="15.441" r="2.147" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="12.546" cy="8.559" r="2.396" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="9.136" cy="11.726" r="2.100" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="12.571" cy="11.415" r="2.100" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="15.111" cy="10.688" r="1.849" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="8.889" cy="15.441" r="2.147" fill="#6E4A2B" stroke="none"/>
+<circle cx="8.180" cy="14.732" r="0.730" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="12.546" cy="8.559" r="2.396" fill="#6E4A2B" stroke="none"/>
+<circle cx="11.755" cy="7.768" r="0.815" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="9.136" cy="11.726" r="2.100" fill="#6E4A2B" stroke="none"/>
+<circle cx="8.443" cy="11.033" r="0.714" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="12.571" cy="11.415" r="2.100" fill="#6E4A2B" stroke="none"/>
+<circle cx="11.878" cy="10.722" r="0.714" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="15.111" cy="10.688" r="1.849" fill="#6E4A2B" stroke="none"/>
+<circle cx="14.501" cy="10.078" r="0.629" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+</svg>

@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_linerr" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>P200-SX combustor liner after running realistic</title>
+  <desc>Realistic drawing of the JetCat P200-SX combustor liner with heat tint, diffuser vanes on top, upright. Heat-tinted perforated stainless combustor liner with the diffuser vane ring at the top, stands for the JetCat P200-SX liner after running, side elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>P200-SX combustor liner after running realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the JetCat P200-SX combustor liner with heat tint, diffuser vanes on top, upright. Heat-tinted perforated stainless combustor liner with the diffuser vane ring at the top, stands for the JetCat P200-SX liner after running, side elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>teardown photos IMG_2725, IMG_2727, IMG_2741</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg">
+<linearGradient id="real-linerr-linerr-al" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E969C" /><stop offset="0.18" stop-color="#C3C9CD" /><stop offset="0.38" stop-color="#F4F6F7" /><stop offset="0.62" stop-color="#D5DADD" /><stop offset="0.86" stop-color="#A3AAB0" /><stop offset="1" stop-color="#7D858B" /></linearGradient>
+<linearGradient id="real-linerr-linerr-vane" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C848A" /><stop offset="0.2" stop-color="#CDD3D7" /><stop offset="0.42" stop-color="#F4F6F7" /><stop offset="0.65" stop-color="#C3C9CD" /><stop offset="0.9" stop-color="#8E969C" /><stop offset="1" stop-color="#6C7379" /></linearGradient>
+<linearGradient id="real-linerr-linerr-tintv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFC6B2" /><stop offset="0.1" stop-color="#D9BE84" /><stop offset="0.2" stop-color="#BFA071" /><stop offset="0.3" stop-color="#8E7FA0" /><stop offset="0.36" stop-color="#6E7FAE" /><stop offset="0.44" stop-color="#A9895E" /><stop offset="0.55" stop-color="#8F8A80" /><stop offset="0.72" stop-color="#7E7B74" /><stop offset="0.86" stop-color="#A2906A" /><stop offset="0.93" stop-color="#7B7398" /><stop offset="1" stop-color="#8C8676" /></linearGradient>
+<linearGradient id="real-linerr-linerr-shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity="0.55" /><stop offset="0.12" stop-color="#000000" stop-opacity="0.2" /><stop offset="0.3" stop-color="#FFFFFF" stop-opacity="0.28" /><stop offset="0.42" stop-color="#FFFFFF" stop-opacity="0.05" /><stop offset="0.7" stop-color="#000000" stop-opacity="0.1" /><stop offset="0.9" stop-color="#000000" stop-opacity="0.38" /><stop offset="1" stop-color="#000000" stop-opacity="0.6" /></linearGradient>
+<linearGradient id="real-linerr-linerr-sleeve" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E6457" /><stop offset="0.25" stop-color="#CDB98F" /><stop offset="0.4" stop-color="#E3D2A8" /><stop offset="0.6" stop-color="#A99467" /><stop offset="0.85" stop-color="#6F6A80" /><stop offset="1" stop-color="#4E4A55" /></linearGradient>
+<linearGradient id="real-linerr-linerr-flg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A7670" /><stop offset="0.5" stop-color="#56524C" /><stop offset="1" stop-color="#36332F" /></linearGradient>
+<linearGradient id="real-linerr-linerr-stl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E969C" /><stop offset="0.18" stop-color="#C3C9CD" /><stop offset="0.38" stop-color="#F4F6F7" /><stop offset="0.62" stop-color="#D5DADD" /><stop offset="0.86" stop-color="#A3AAB0" /><stop offset="1" stop-color="#7D858B" /></linearGradient>
+<linearGradient id="real-linerr-linerr-blu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5D6FB0" stop-opacity="0" /><stop offset="0.35" stop-color="#6A64A8" stop-opacity="0.75" /><stop offset="0.6" stop-color="#3E6FA8" stop-opacity="0.7" /><stop offset="1" stop-color="#C79A55" stop-opacity="0" /></linearGradient>
+<clipPath id="real-linerr-linerr-cl"><rect x="4.8" y="6.25" width="14.4" height="12.2" fill="#000" /></clipPath>
+<radialGradient id="real-linerr-linerr-sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient>
+</defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-linerr-linerr" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="12" cy="22" rx="9.6" ry="0.75" fill="url(#real-linerr-linerr-sh)" />
+<rect x="5.6" y="20.9" width="0.42" height="1.1" rx="0.08" fill="#3A3834" />
+<line x1="5.6" y1="21.2" x2="6.02" y2="21.3" stroke="#7A7670" stroke-width="0.07" />
+<line x1="5.6" y1="21.45" x2="6.02" y2="21.55" stroke="#7A7670" stroke-width="0.07" />
+<line x1="5.6" y1="21.7" x2="6.02" y2="21.8" stroke="#7A7670" stroke-width="0.07" />
+<rect x="18" y="20.9" width="0.42" height="1.1" rx="0.08" fill="#3A3834" />
+<line x1="18" y1="21.2" x2="18.42" y2="21.3" stroke="#7A7670" stroke-width="0.07" />
+<line x1="18" y1="21.45" x2="18.42" y2="21.55" stroke="#7A7670" stroke-width="0.07" />
+<line x1="18" y1="21.7" x2="18.42" y2="21.8" stroke="#7A7670" stroke-width="0.07" />
+<rect x="3.6" y="19.75" width="16.8" height="1.25" rx="0.3" fill="url(#real-linerr-linerr-flg)" stroke="#24221F" stroke-width="0.16" />
+<path d="M3.9 19.82 L5.6 19.82 L5.4 20.08 Q4.75 20.22 4.1 20.05 Z" fill="#B8502C" opacity="0.85" />
+<path d="M6.3 19.82 L6.9 19.82 L6.7 20.08 Q6.6 20.22 6.5 20.05 Z" fill="#B8502C" opacity="0.85" />
+<path d="M8.8 19.82 L11.4 19.82 L11.2 20.08 Q10.1 20.22 9 20.05 Z" fill="#B8502C" opacity="0.85" />
+<path d="M12.8 19.82 L13.3 19.82 L13.1 20.08 Q13.05 20.22 13 20.05 Z" fill="#B8502C" opacity="0.85" />
+<path d="M16.2 19.82 L18.4 19.82 L18.2 20.08 Q17.3 20.22 16.4 20.05 Z" fill="#B8502C" opacity="0.85" />
+<path d="M19.2 19.82 L20.1 19.82 L19.9 20.08 Q19.65 20.22 19.4 20.05 Z" fill="#B8502C" opacity="0.85" />
+<circle cx="4.6" cy="20.45" r="0.17" fill="#1E1C1A" />
+<circle cx="7.2" cy="20.45" r="0.17" fill="#1E1C1A" />
+<circle cx="9.8" cy="20.45" r="0.17" fill="#1E1C1A" />
+<circle cx="14.2" cy="20.45" r="0.17" fill="#1E1C1A" />
+<circle cx="16.8" cy="20.45" r="0.17" fill="#1E1C1A" />
+<circle cx="19.4" cy="20.45" r="0.17" fill="#1E1C1A" />
+<rect x="5.9" y="18.2" width="12.2" height="1.6" rx="0.1" fill="url(#real-linerr-linerr-sleeve)" stroke="#3E3A34" stroke-width="0.15" />
+<rect x="4.8" y="6.25" width="14.4" height="12.2" rx="0.15" fill="url(#real-linerr-linerr-tintv)" stroke="#3A3630" stroke-width="0.2" />
+<g clip-path="url(#real-linerr-linerr-cl)">
+<path d="M4.8 9.6 Q6.2 9.0 7.6 9.8 T10.6 9.5 T13.4 10.0 T16.4 9.4 T19.2 9.9 L19.2 11.4 Q17.8 10.8 16.4 11.3 T13.4 11.0 T10.6 11.4 T7.6 10.9 T4.8 11.3 Z" fill="url(#real-linerr-linerr-blu)" />
+<path d="M4.8 16.4 Q6.6 15.9 8.4 16.6 T12.0 16.3 T15.6 16.8 T19.2 16.2 L19.2 17.2 Q17.4 17.6 15.6 17.2 T12.0 17.3 T8.4 17.0 T4.8 17.3 Z" fill="url(#real-linerr-linerr-blu)" opacity="0.7" />
+<ellipse cx="12" cy="7.55" rx="0.2" ry="0.2" fill="#16130F" />
+<ellipse cx="13.497" cy="7.55" rx="0.196" ry="0.2" fill="#16130F" />
+<ellipse cx="14.929" cy="7.55" rx="0.183" ry="0.2" fill="#16130F" />
+<ellipse cx="16.232" cy="7.55" rx="0.162" ry="0.2" fill="#16130F" />
+<ellipse cx="17.351" cy="7.55" rx="0.134" ry="0.2" fill="#16130F" />
+<ellipse cx="18.235" cy="7.55" rx="0.1" ry="0.2" fill="#16130F" />
+<ellipse cx="18.848" cy="7.55" rx="0.062" ry="0.2" fill="#16130F" />
+<ellipse cx="5.152" cy="7.55" rx="0.062" ry="0.2" fill="#16130F" />
+<ellipse cx="5.765" cy="7.55" rx="0.1" ry="0.2" fill="#16130F" />
+<ellipse cx="6.649" cy="7.55" rx="0.134" ry="0.2" fill="#16130F" />
+<ellipse cx="7.768" cy="7.55" rx="0.162" ry="0.2" fill="#16130F" />
+<ellipse cx="9.071" cy="7.55" rx="0.183" ry="0.2" fill="#16130F" />
+<ellipse cx="10.503" cy="7.55" rx="0.196" ry="0.2" fill="#16130F" />
+<ellipse cx="12.753" cy="8.55" rx="0.219" ry="0.22" fill="#16130F" />
+<ellipse cx="14.225" cy="8.55" rx="0.209" ry="0.22" fill="#16130F" />
+<ellipse cx="15.6" cy="8.55" rx="0.191" ry="0.22" fill="#16130F" />
+<ellipse cx="16.818" cy="8.55" rx="0.163" ry="0.22" fill="#16130F" />
+<ellipse cx="17.825" cy="8.55" rx="0.129" ry="0.22" fill="#16130F" />
+<ellipse cx="18.578" cy="8.55" rx="0.089" ry="0.22" fill="#16130F" />
+<ellipse cx="19.043" cy="8.55" rx="0.046" ry="0.22" fill="#16130F" />
+<ellipse cx="4.957" cy="8.55" rx="0.046" ry="0.22" fill="#16130F" />
+<ellipse cx="5.422" cy="8.55" rx="0.089" ry="0.22" fill="#16130F" />
+<ellipse cx="6.175" cy="8.55" rx="0.129" ry="0.22" fill="#16130F" />
+<ellipse cx="7.182" cy="8.55" rx="0.163" ry="0.22" fill="#16130F" />
+<ellipse cx="8.4" cy="8.55" rx="0.191" ry="0.22" fill="#16130F" />
+<ellipse cx="9.775" cy="8.55" rx="0.209" ry="0.22" fill="#16130F" />
+<ellipse cx="11.247" cy="8.55" rx="0.219" ry="0.22" fill="#16130F" />
+<ellipse cx="12" cy="9.6" rx="0.24" ry="0.24" fill="#16130F" />
+<ellipse cx="13.497" cy="9.6" rx="0.235" ry="0.24" fill="#16130F" />
+<ellipse cx="14.929" cy="9.6" rx="0.219" ry="0.24" fill="#16130F" />
+<ellipse cx="16.232" cy="9.6" rx="0.194" ry="0.24" fill="#16130F" />
+<ellipse cx="17.351" cy="9.6" rx="0.161" ry="0.24" fill="#16130F" />
+<ellipse cx="18.235" cy="9.6" rx="0.12" ry="0.24" fill="#16130F" />
+<ellipse cx="18.848" cy="9.6" rx="0.074" ry="0.24" fill="#16130F" />
+<ellipse cx="5.152" cy="9.6" rx="0.074" ry="0.24" fill="#16130F" />
+<ellipse cx="5.765" cy="9.6" rx="0.12" ry="0.24" fill="#16130F" />
+<ellipse cx="6.649" cy="9.6" rx="0.161" ry="0.24" fill="#16130F" />
+<ellipse cx="7.768" cy="9.6" rx="0.194" ry="0.24" fill="#16130F" />
+<ellipse cx="9.071" cy="9.6" rx="0.219" ry="0.24" fill="#16130F" />
+<ellipse cx="10.503" cy="9.6" rx="0.235" ry="0.24" fill="#16130F" />
+<ellipse cx="12.753" cy="10.65" rx="0.239" ry="0.24" fill="#16130F" />
+<ellipse cx="14.225" cy="10.65" rx="0.228" ry="0.24" fill="#16130F" />
+<ellipse cx="15.6" cy="10.65" rx="0.208" ry="0.24" fill="#16130F" />
+<ellipse cx="16.818" cy="10.65" rx="0.178" ry="0.24" fill="#16130F" />
+<ellipse cx="17.825" cy="10.65" rx="0.141" ry="0.24" fill="#16130F" />
+<ellipse cx="18.578" cy="10.65" rx="0.098" ry="0.24" fill="#16130F" />
+<ellipse cx="19.043" cy="10.65" rx="0.05" ry="0.24" fill="#16130F" />
+<ellipse cx="4.957" cy="10.65" rx="0.05" ry="0.24" fill="#16130F" />
+<ellipse cx="5.422" cy="10.65" rx="0.098" ry="0.24" fill="#16130F" />
+<ellipse cx="6.175" cy="10.65" rx="0.141" ry="0.24" fill="#16130F" />
+<ellipse cx="7.182" cy="10.65" rx="0.178" ry="0.24" fill="#16130F" />
+<ellipse cx="8.4" cy="10.65" rx="0.208" ry="0.24" fill="#16130F" />
+<ellipse cx="9.775" cy="10.65" rx="0.228" ry="0.24" fill="#16130F" />
+<ellipse cx="11.247" cy="10.65" rx="0.239" ry="0.24" fill="#16130F" />
+<ellipse cx="12.565" cy="12.6" rx="0.379" ry="0.38" fill="#16130F" />
+<path d="M12.262 12.771 A0.379 0.38 0 0 0 12.868 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="14.755" cy="12.6" rx="0.351" ry="0.38" fill="#16130F" />
+<path d="M14.474 12.771 A0.351 0.38 0 0 0 15.036 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="16.676" cy="12.6" rx="0.289" ry="0.38" fill="#16130F" />
+<path d="M16.445 12.771 A0.289 0.38 0 0 0 16.907 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="18.139" cy="12.6" rx="0.199" ry="0.38" fill="#16130F" />
+<path d="M17.98 12.771 A0.199 0.38 0 0 0 18.298 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="19.001" cy="12.6" rx="0.089" ry="0.38" fill="#16130F" />
+<path d="M18.93 12.771 A0.089 0.38 0 0 0 19.072 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="5.348" cy="12.6" rx="0.145" ry="0.38" fill="#16130F" />
+<path d="M5.232 12.771 A0.145 0.38 0 0 0 5.464 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="6.525" cy="12.6" rx="0.247" ry="0.38" fill="#16130F" />
+<path d="M6.328 12.771 A0.247 0.38 0 0 0 6.723 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="8.238" cy="12.6" rx="0.324" ry="0.38" fill="#16130F" />
+<path d="M7.979 12.771 A0.324 0.38 0 0 0 8.497 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="10.319" cy="12.6" rx="0.37" ry="0.38" fill="#16130F" />
+<path d="M10.024 12.771 A0.37 0.38 0 0 0 10.615 12.771" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="12" cy="14.4" rx="0.5" ry="0.5" fill="#16130F" />
+<path d="M11.6 14.625 A0.5 0.5 0 0 0 12.4 14.625" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="15.124" cy="14.4" rx="0.45" ry="0.5" fill="#16130F" />
+<path d="M14.764 14.625 A0.45 0.5 0 0 0 15.484 14.625" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="17.629" cy="14.4" rx="0.312" ry="0.5" fill="#16130F" />
+<path d="M17.38 14.625 A0.312 0.5 0 0 0 17.879 14.625" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="19.019" cy="14.4" rx="0.111" ry="0.5" fill="#16130F" />
+<path d="M18.93 14.625 A0.111 0.5 0 0 0 19.108 14.625" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="4.981" cy="14.4" rx="0.111" ry="0.5" fill="#16130F" />
+<path d="M4.892 14.625 A0.111 0.5 0 0 0 5.07 14.625" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="6.371" cy="14.4" rx="0.312" ry="0.5" fill="#16130F" />
+<path d="M6.121 14.625 A0.312 0.5 0 0 0 6.62 14.625" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="8.876" cy="14.4" rx="0.45" ry="0.5" fill="#16130F" />
+<path d="M8.516 14.625 A0.45 0.5 0 0 0 9.236 14.625" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="14.225" cy="16.35" rx="0.685" ry="0.72" fill="#16130F" />
+<path d="M13.677 16.674 A0.685 0.72 0 0 0 14.773 16.674" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="17.825" cy="16.35" rx="0.423" ry="0.72" fill="#16130F" />
+<path d="M17.486 16.674 A0.423 0.72 0 0 0 18.163 16.674" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="6.175" cy="16.35" rx="0.423" ry="0.72" fill="#16130F" />
+<path d="M5.837 16.674 A0.423 0.72 0 0 0 6.514 16.674" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<ellipse cx="9.775" cy="16.35" rx="0.685" ry="0.72" fill="#16130F" />
+<path d="M9.227 16.674 A0.685 0.72 0 0 0 10.323 16.674" fill="none" stroke="#E8DCC0" stroke-width="0.07" opacity="0.5" />
+<rect x="4.8" y="6.25" width="14.4" height="12.2" fill="url(#real-linerr-linerr-shade)" />
+</g>
+<rect x="4.6" y="6.1" width="14.8" height="0.75" rx="0.3" fill="url(#real-linerr-linerr-sleeve)" stroke="#3E3A34" stroke-width="0.15" />
+<ellipse cx="5.2" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="6" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="6.8" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="7.6" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="8.4" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="9.2" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="10" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="10.8" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="11.6" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="12.4" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="13.2" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="14" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="14.8" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="15.6" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="16.4" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="17.2" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="18" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<ellipse cx="18.8" cy="6.47" rx="0.3" ry="0.18" fill="#5E5040" opacity="0.35" />
+<rect x="8.1" y="17.9" width="0.5" height="0.75" rx="0.08" fill="url(#real-linerr-linerr-stl)" stroke="#4E565C" stroke-width="0.08" />
+<rect x="15.6" y="17.9" width="0.5" height="0.75" rx="0.08" fill="url(#real-linerr-linerr-stl)" stroke="#4E565C" stroke-width="0.08" />
+<rect x="19.1" y="9" width="0.9" height="1.6" rx="0.1" fill="url(#real-linerr-linerr-stl)" stroke="#3E454A" stroke-width="0.12" />
+<rect x="19.8" y="9.25" width="0.75" height="1.1" rx="0.1" fill="url(#real-linerr-linerr-stl)" stroke="#3E454A" stroke-width="0.12" />
+<rect x="19.1" y="14" width="1.2" height="0.6" rx="0.15" fill="url(#real-linerr-linerr-stl)" stroke="#3E454A" stroke-width="0.1" />
+<rect x="5.4" y="5.2" width="13.2" height="1" fill="#2A2622" />
+<rect x="6.4" y="5.15" width="0.28" height="1" fill="#C9A24A" />
+<rect x="8.3" y="5.15" width="0.28" height="1" fill="#C9A24A" />
+<rect x="10.4" y="5.15" width="0.28" height="1" fill="#C9A24A" />
+<rect x="12.5" y="5.15" width="0.28" height="1" fill="#C9A24A" />
+<rect x="14.6" y="5.15" width="0.28" height="1" fill="#C9A24A" />
+<rect x="16.7" y="5.15" width="0.28" height="1" fill="#C9A24A" />
+<rect x="3.1" y="3" width="17.8" height="2.5" rx="0.2" fill="#2A2E32" stroke="#24282C" stroke-width="0.15" />
+<path d="M12.253 3.05 L12.852 3.05 Q13.017 4.2 13.401 5.45 L12.802 5.45 Q12.418 4.2 12.253 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M14.077 3.05 L14.656 3.05 Q14.815 4.2 15.186 5.45 L14.606 5.45 Q14.236 4.2 14.077 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M15.808 3.05 L16.346 3.05 Q16.492 4.2 16.833 5.45 L16.296 5.45 Q15.955 4.2 15.808 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M17.372 3.05 L17.846 3.05 Q17.973 4.2 18.27 5.45 L17.796 5.45 Q17.5 4.2 17.372 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M18.701 3.05 L19.092 3.05 Q19.195 4.2 19.434 5.45 L19.042 5.45 Q18.803 4.2 18.701 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M19.735 3.05 L20.03 3.05 Q20.103 4.2 20.274 5.45 L19.98 5.45 Q19.808 4.2 19.735 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M20.43 3.05 L20.617 3.05 Q20.658 4.2 20.754 5.45 L20.567 5.45 Q20.471 4.2 20.43 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M3.252 3.05 L3.394 3.05 Q3.422 4.2 3.486 5.45 L3.344 5.45 Q3.28 4.2 3.252 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M3.692 3.05 L3.944 3.05 Q4.005 4.2 4.147 5.45 L3.894 5.45 Q3.752 4.2 3.692 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M4.493 3.05 L4.847 3.05 Q4.939 4.2 5.152 5.45 L4.797 5.45 Q4.584 4.2 4.493 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M5.621 3.05 L6.064 3.05 Q6.182 4.2 6.457 5.45 L6.014 5.45 Q5.739 4.2 5.621 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M7.028 3.05 L7.542 3.05 Q7.681 4.2 8.006 5.45 L7.492 5.45 Q7.167 4.2 7.028 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M8.65 3.05 L9.215 3.05 Q9.37 4.2 9.731 5.45 L9.165 5.45 Q8.804 4.2 8.65 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<path d="M10.417 3.05 L11.012 3.05 Q11.175 4.2 11.556 5.45 L10.962 5.45 Q10.581 4.2 10.417 3.05 Z" fill="url(#real-linerr-linerr-vane)" stroke="#4E565C" stroke-width="0.06" />
+<rect x="3.1" y="3" width="17.8" height="2.5" rx="0.2" fill="none" stroke="#24282C" stroke-width="0.15" />
+<rect x="2.9" y="1.3" width="18.2" height="1.8" rx="0.25" fill="url(#real-linerr-linerr-al)" stroke="#4E565C" stroke-width="0.16" />
+<line x1="3" y1="2.2" x2="21" y2="2.2" stroke="#121314" stroke-width="0.22" />
+<circle cx="6" cy="1.72" r="0.14" fill="#3E454A" />
+<circle cx="10.4" cy="1.72" r="0.14" fill="#3E454A" />
+<circle cx="14.8" cy="1.72" r="0.14" fill="#3E454A" />
+<circle cx="18.6" cy="1.72" r="0.14" fill="#3E454A" />
+</g>
+</g>
+  </g>
+</svg>

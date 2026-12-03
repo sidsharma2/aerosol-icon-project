@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="49.27px" height="52.57px" viewBox="5.790 5.232 12.319 13.143">
+<title>Young soot brown carbon N = 8</title>
+<desc>Young soot (brown carbon) aggregate of 8 primaries from the particle-resolved soot model (Carbone ethylene flame, 40 to 50 ms), brown shaded spheres</desc>
+<circle cx="10.675" cy="15.034" r="1.569" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="15.627" cy="10.288" r="1.786" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="13.261" cy="13.235" r="2.209" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="15.950" cy="8.198" r="1.558" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="10.428" cy="15.003" r="1.611" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="8.050" cy="16.114" r="1.660" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="14.391" cy="7.886" r="2.054" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="10.492" cy="15.849" r="1.198" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="10.675" cy="15.034" r="1.569" fill="#6E4A2B" stroke="none"/>
+<circle cx="10.157" cy="14.516" r="0.533" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="15.627" cy="10.288" r="1.786" fill="#6E4A2B" stroke="none"/>
+<circle cx="15.038" cy="9.699" r="0.607" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="13.261" cy="13.235" r="2.209" fill="#6E4A2B" stroke="none"/>
+<circle cx="12.532" cy="12.506" r="0.751" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="15.950" cy="8.198" r="1.558" fill="#6E4A2B" stroke="none"/>
+<circle cx="15.436" cy="7.684" r="0.530" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="10.428" cy="15.003" r="1.611" fill="#6E4A2B" stroke="none"/>
+<circle cx="9.897" cy="14.471" r="0.548" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="8.050" cy="16.114" r="1.660" fill="#6E4A2B" stroke="none"/>
+<circle cx="7.502" cy="15.566" r="0.565" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="14.391" cy="7.886" r="2.054" fill="#6E4A2B" stroke="none"/>
+<circle cx="13.713" cy="7.208" r="0.698" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="10.492" cy="15.849" r="1.198" fill="#6E4A2B" stroke="none"/>
+<circle cx="10.097" cy="15.453" r="0.407" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+</svg>

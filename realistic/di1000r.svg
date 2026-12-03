@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_di1000r" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>DI-1000-type diluter realistic</title>
+  <desc>Realistic drawing of the Dekati DI-1000 ejector diluter. Stainless ejector diluter with Swagelok-type end fittings and a dilution air port, stands for the Dekati DI-1000, side elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>DI-1000-type diluter realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the Dekati DI-1000 ejector diluter. Stainless ejector diluter with Swagelok-type end fittings and a dilution air port, stands for the Dekati DI-1000, side elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=Dekati+DI-1000</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg">
+<linearGradient id="real-di1000r-di1000r-stl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AEB5BA" /><stop offset="0.16" stop-color="#F4F6F7" /><stop offset="0.34" stop-color="#E3E7EA" /><stop offset="0.6" stop-color="#C3C9CD" /><stop offset="0.84" stop-color="#959DA3" /><stop offset="1" stop-color="#B4BBC0" /></linearGradient>
+<linearGradient id="real-di1000r-di1000r-stl2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AA2A8" /><stop offset="0.18" stop-color="#E6EAEC" /><stop offset="0.4" stop-color="#C8CED2" /><stop offset="0.75" stop-color="#9CA4AA" /><stop offset="1" stop-color="#7C848A" /></linearGradient>
+<linearGradient id="real-di1000r-di1000r-nut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8BFC4" /><stop offset="0.25" stop-color="#F0F2F3" /><stop offset="0.5" stop-color="#C9CED2" /><stop offset="0.52" stop-color="#A7AEB3" /><stop offset="0.8" stop-color="#D6DBDE" /><stop offset="1" stop-color="#8C9399" /></linearGradient>
+<linearGradient id="real-di1000r-di1000r-brush" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0" /><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.35" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" /></linearGradient>
+<radialGradient id="real-di1000r-di1000r-sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient>
+</defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-di1000r-di1000r" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="12" cy="22" rx="9.5" ry="0.7" fill="url(#real-di1000r-di1000r-sh)" />
+<rect x="1.2" y="11.65" width="1.4" height="1.3" fill="url(#real-di1000r-di1000r-stl)" stroke="#5E666C" stroke-width="0.12" />
+<rect x="21.4" y="11.65" width="1.4" height="1.3" fill="url(#real-di1000r-di1000r-stl)" stroke="#5E666C" stroke-width="0.12" />
+<rect x="2.35" y="10.75" width="1.25" height="3.1" rx="0.12" fill="url(#real-di1000r-di1000r-nut)" stroke="#5E666C" stroke-width="0.14" />
+<line x1="2.47" y1="12.3" x2="3.48" y2="12.3" stroke="#8C9399" stroke-width="0.1" />
+<rect x="20.4" y="10.75" width="1.25" height="3.1" rx="0.12" fill="url(#real-di1000r-di1000r-nut)" stroke="#5E666C" stroke-width="0.14" />
+<line x1="20.52" y1="12.3" x2="21.53" y2="12.3" stroke="#8C9399" stroke-width="0.1" />
+<rect x="3.5" y="10.4" width="3.2" height="3.8" rx="0.3" fill="url(#real-di1000r-di1000r-stl2)" stroke="#5E666C" stroke-width="0.16" />
+<rect x="17.1" y="10.4" width="3.4" height="3.8" rx="0.3" fill="url(#real-di1000r-di1000r-stl2)" stroke="#5E666C" stroke-width="0.16" />
+<rect x="4.45" y="8.1" width="1.1" height="2.4" fill="url(#real-di1000r-di1000r-stl)" stroke="#5E666C" stroke-width="0.12" />
+<rect x="4" y="8.75" width="2" height="1.05" rx="0.1" fill="url(#real-di1000r-di1000r-nut)" stroke="#5E666C" stroke-width="0.12" />
+<rect x="18.3" y="8.6" width="1" height="1.9" fill="url(#real-di1000r-di1000r-stl)" stroke="#5E666C" stroke-width="0.12" />
+<rect x="17.9" y="9" width="1.8" height="0.95" rx="0.1" fill="url(#real-di1000r-di1000r-nut)" stroke="#5E666C" stroke-width="0.12" />
+<rect x="6.4" y="9.2" width="10.9" height="6.2" rx="0.55" fill="url(#real-di1000r-di1000r-stl)" stroke="#5E666C" stroke-width="0.2" />
+<rect x="6.4" y="9.2" width="0.55" height="6.2" rx="0.25" fill="#000000" opacity="0.12" />
+<rect x="7.4" y="9.75" width="6.5" height="0.35" fill="url(#real-di1000r-di1000r-brush)" />
+<line x1="8.3" y1="9.25" x2="8.3" y2="15.35" stroke="#7C848A" stroke-width="0.12" />
+<line x1="8.42" y1="9.25" x2="8.42" y2="15.35" stroke="#FFFFFF" stroke-width="0.08" opacity="0.7" />
+<rect x="14.85" y="7.9" width="0.5" height="0.7" fill="url(#real-di1000r-di1000r-stl)" stroke="#4E565C" stroke-width="0.1" />
+<rect x="14.5" y="7.9" width="1.2" height="0.3" rx="0.08" fill="url(#real-di1000r-di1000r-nut)" stroke="#4E565C" stroke-width="0.08" />
+<rect x="14.85" y="16" width="0.5" height="0.7" fill="url(#real-di1000r-di1000r-stl)" stroke="#4E565C" stroke-width="0.1" />
+<rect x="14.5" y="16.45" width="1.2" height="0.3" rx="0.08" fill="url(#real-di1000r-di1000r-nut)" stroke="#4E565C" stroke-width="0.08" />
+<rect x="14.15" y="8.45" width="0.85" height="7.7" rx="0.25" fill="url(#real-di1000r-di1000r-stl2)" stroke="#4E565C" stroke-width="0.16" />
+<rect x="15.2" y="8.45" width="0.85" height="7.7" rx="0.25" fill="url(#real-di1000r-di1000r-stl2)" stroke="#4E565C" stroke-width="0.16" />
+<rect x="14.98" y="8.7" width="0.24" height="7.2" fill="#2A2E32" />
+<rect x="14.3" y="8.7" width="0.22" height="7.2" rx="0.1" fill="#FFFFFF" opacity="0.5" />
+<rect x="15.35" y="8.7" width="0.22" height="7.2" rx="0.1" fill="#FFFFFF" opacity="0.5" />
+<line x1="6.75" y1="9.3" x2="6.75" y2="15.3" stroke="#FFFFFF" stroke-width="0.1" opacity="0.6" />
+<line x1="17.05" y1="9.4" x2="17.05" y2="15.2" stroke="#4E565C" stroke-width="0.12" />
+</g>
+</g>
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-pah_haca_growth_labelled" width="48mm" height="24mm"
+     viewBox="0 0 48 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>PAH growth by HACA labelled</title>
+  <desc>Benzene to naphthalene to pyrene by HACA, with names and '+ C2H2' on the arrows. View: 2D structural formulas. Artboard 48 x 24 mm. Variant: standalone. Colours: house palette. Drawn for the UBC icon library.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>PAH growth by HACA labelled</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Benzene to naphthalene to pyrene by HACA, with names and '+ C2H2' on the arrows. View: 2D structural formulas. Artboard 48 x 24 mm. Variant: standalone. Colours: house palette. Drawn for the UBC icon library.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>Drawn for the UBC icon library.</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>21 PAHs and soot formation</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <path d="M 9.534,7.171 L 5.500,4.842" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 9.534,7.171 L 9.534,11.829" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.602,8.009 L 8.602,10.991" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 5.500,4.842 L 1.466,7.171" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 5.240,6.068 L 2.658,7.558" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 1.466,7.171 L 1.466,11.829" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 1.466,11.829 L 5.500,14.158" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 2.658,11.442 L 5.240,12.932" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 5.500,14.158 L 9.534,11.829" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 11.000,9.500 L 14.900,9.500" fill="none" stroke="#1A1A1A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.500,9.500 L 14.600,9.050 L 14.600,9.950 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M 22.500,7.862 L 19.664,6.225" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 22.500,7.862 L 22.500,11.138" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 22.500,7.862 L 25.336,6.225" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 23.338,8.135 L 25.153,7.087" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 19.664,6.225 L 16.828,7.862" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 19.481,7.087 L 17.666,8.135" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 16.828,7.862 L 16.828,11.138" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 16.828,11.138 L 19.664,12.775" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.666,10.865 L 19.481,11.913" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 19.664,12.775 L 22.500,11.138" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 22.500,11.138 L 25.336,12.775" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 23.338,10.865 L 25.153,11.913" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 28.172,7.862 L 25.336,6.225" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 28.172,7.862 L 28.172,11.138" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 27.517,8.452 L 27.517,10.548" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 25.336,12.775 L 28.172,11.138" fill="none" stroke="#1A1A1A" stroke-width="0.246" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 30.000,9.500 L 33.900,9.500" fill="none" stroke="#1A1A1A" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 34.500,9.500 L 33.600,9.050 L 33.600,9.950 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M 41.250,8.250 L 39.085,7.000" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 41.250,8.250 L 41.250,10.750" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 40.750,8.700 L 40.750,10.300" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 41.250,8.250 L 43.415,7.000" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 39.085,7.000 L 36.920,8.250" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 38.945,7.658 L 37.560,8.458" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 39.085,7.000 L 39.085,4.500" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 36.920,8.250 L 36.920,10.750" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 36.920,10.750 L 39.085,12.000" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 37.560,10.542 L 38.945,11.342" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 39.085,12.000 L 41.250,10.750" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 39.085,12.000 L 39.085,14.500" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 41.250,10.750 L 43.415,12.000" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 45.580,8.250 L 43.415,7.000" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 45.580,8.250 L 45.580,10.750" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 45.080,8.700 L 45.080,10.300" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 43.415,7.000 L 43.415,4.500" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 42.915,6.550 L 42.915,4.950" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 43.415,12.000 L 45.580,10.750" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 43.415,12.000 L 43.415,14.500" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 42.915,12.450 L 42.915,14.050" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 43.415,4.500 L 41.250,3.250" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 41.250,3.250 L 39.085,4.500" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 41.110,3.908 L 39.725,4.708" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 39.085,14.500 L 41.250,15.750" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 39.725,14.292 L 41.110,15.092" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 41.250,15.750 L 43.415,14.500" fill="none" stroke="#1A1A1A" stroke-width="0.188" stroke-linejoin="round" stroke-linecap="round"/>
+    <text xml:space="preserve" x="13.200" y="8.200" font-size="1.250" text-anchor="middle" fill="#1A1A1A" font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Times New Roman', serif">+ C<tspan baseline-shift="sub" font-size="70%">2</tspan>H<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+    <text xml:space="preserve" x="32.200" y="8.200" font-size="1.250" text-anchor="middle" fill="#1A1A1A" font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Times New Roman', serif">+ C<tspan baseline-shift="sub" font-size="70%">2</tspan>H<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+    <text xml:space="preserve" x="5.500" y="19.500" font-size="1.600" text-anchor="middle" fill="#1A1A1A" font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Times New Roman', serif">Benzene</text>
+    <text xml:space="preserve" x="22.500" y="19.500" font-size="1.600" text-anchor="middle" fill="#1A1A1A" font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Times New Roman', serif">Naphthalene</text>
+    <text xml:space="preserve" x="41.200" y="19.500" font-size="1.600" text-anchor="middle" fill="#1A1A1A" font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Times New Roman', serif">Pyrene</text>
+    <text xml:space="preserve" x="24.000" y="22.600" font-size="1.400" text-anchor="middle" fill="#4A5056" font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Times New Roman', serif">HACA growth</text>
+  </g>
+</svg>

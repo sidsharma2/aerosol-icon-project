@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="62.20px" height="59.93px" viewBox="4.236 4.621 15.551 14.982">
+<title>Nascent (young) soot</title>
+<desc>Young soot as brown carbon: a small aggregate of 12 partly merged, liquid-like primaries, brown because young soot is less graphitic and absorbs more in the blue; geometry from the particle-resolved soot model (Carbone flame, 46 ms)</desc>
+<circle cx="8.820" cy="8.666" r="1.971" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="12.959" cy="8.827" r="1.835" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="17.529" cy="9.770" r="1.658" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="9.761" cy="7.932" r="1.704" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="15.723" cy="7.761" r="1.400" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="16.586" cy="6.780" r="1.559" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="11.061" cy="14.546" r="1.430" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="8.429" cy="13.473" r="1.758" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="8.926" cy="10.277" r="1.832" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="6.471" cy="15.345" r="1.634" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="9.222" cy="17.220" r="1.783" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="9.991" cy="8.875" r="1.942" fill="#6E4A2B" stroke="#2B1B0E" stroke-width="0.315" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="8.820" cy="8.666" r="1.971" fill="#6E4A2B" stroke="none"/>
+<circle cx="8.170" cy="8.016" r="0.670" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="12.959" cy="8.827" r="1.835" fill="#6E4A2B" stroke="none"/>
+<circle cx="12.354" cy="8.221" r="0.624" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="17.529" cy="9.770" r="1.658" fill="#6E4A2B" stroke="none"/>
+<circle cx="16.982" cy="9.223" r="0.564" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="9.761" cy="7.932" r="1.704" fill="#6E4A2B" stroke="none"/>
+<circle cx="9.199" cy="7.369" r="0.579" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="15.723" cy="7.761" r="1.400" fill="#6E4A2B" stroke="none"/>
+<circle cx="15.261" cy="7.299" r="0.476" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="16.586" cy="6.780" r="1.559" fill="#6E4A2B" stroke="none"/>
+<circle cx="16.072" cy="6.266" r="0.530" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="11.061" cy="14.546" r="1.430" fill="#6E4A2B" stroke="none"/>
+<circle cx="10.589" cy="14.074" r="0.486" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="8.429" cy="13.473" r="1.758" fill="#6E4A2B" stroke="none"/>
+<circle cx="7.849" cy="12.893" r="0.598" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="8.926" cy="10.277" r="1.832" fill="#6E4A2B" stroke="none"/>
+<circle cx="8.321" cy="9.672" r="0.623" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="6.471" cy="15.345" r="1.634" fill="#6E4A2B" stroke="none"/>
+<circle cx="5.931" cy="14.806" r="0.556" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="9.222" cy="17.220" r="1.783" fill="#6E4A2B" stroke="none"/>
+<circle cx="8.633" cy="16.632" r="0.606" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+<circle cx="9.991" cy="8.875" r="1.942" fill="#6E4A2B" stroke="none"/>
+<circle cx="9.350" cy="8.234" r="0.660" fill="#A28B77" stroke="none" fill-opacity="0.85"/>
+</svg>

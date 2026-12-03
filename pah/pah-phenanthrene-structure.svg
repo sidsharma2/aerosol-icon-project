@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-pah_phenanthrene_structure" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>Phenanthrene structure</title>
+  <desc>Phenanthrene (C14H10), skeletal formula with Kekule double bonds, no text. View: 2D structural formula. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: black line. Drawn for the UBC icon library.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>Phenanthrene structure</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Phenanthrene (C14H10), skeletal formula with Kekule double bonds, no text. View: 2D structural formula. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: black line. Drawn for the UBC icon library.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>Drawn for the UBC icon library.</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>21 PAHs and soot formation</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <path d="M 10.088,13.104 L 6.265,10.896" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 10.088,13.104 L 10.088,17.519" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 10.088,13.104 L 13.912,10.896" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 11.218,13.471 L 13.665,12.058" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 6.265,10.896 L 2.441,13.104" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 6.018,12.058 L 3.571,13.471" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 2.441,13.104 L 2.441,17.519" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 2.441,17.519 L 6.265,19.726" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 3.571,17.151 L 6.018,18.564" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 6.265,19.726 L 10.088,17.519" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 10.088,17.519 L 13.912,19.726" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 11.218,17.151 L 13.665,18.564" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.735,13.104 L 13.912,10.896" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.735,13.104 L 17.735,17.519" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 16.852,13.898 L 16.852,16.724" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.735,13.104 L 21.559,10.896" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 13.912,10.896 L 13.912,6.481" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 13.912,19.726 L 17.735,17.519" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 21.559,6.481 L 17.735,4.274" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 21.559,6.481 L 21.559,10.896" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 20.676,7.276 L 20.676,10.102" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.735,4.274 L 13.912,6.481" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.488,5.436 L 15.042,6.849" fill="none" stroke="#1A1A1A" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

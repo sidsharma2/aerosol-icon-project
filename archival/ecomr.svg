@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-arch_ecomr" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>ECOM-type gas analyser archival</title>
+  <desc>Flat archival 2D drawing of the ECOM J2KN pro portable flue-gas analyser in its hard case with hose and probe. ECOM J2KN pro-type portable flue-gas analyser in an open black hard case with colour screen, keypad, condensate trap, coiled hose and probe in the lid, flat front elevation. View: front elevation, flat archival 2D. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>ECOM-type gas analyser archival</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Flat archival 2D drawing of the ECOM J2KN pro portable flue-gas analyser in its hard case with hose and probe. ECOM J2KN pro-type portable flue-gas analyser in an open black hard case with colour screen, keypad, condensate trap, coiled hose and probe in the lid, flat front elevation. View: front elevation, flat archival 2D. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=ECOM+J2KN+pro</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>16 Instruments (archival 2D)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><g xmlns="http://www.w3.org/2000/svg" id="arch-ecomr-ecomra">
+<rect x="3.8" y="21.4" width="2.2" height="0.6" rx="0.1" fill="#1E2023" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="18" y="21.4" width="2.2" height="0.6" rx="0.1" fill="#1E2023" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="3.1" y="1.6" width="17.8" height="10.2" rx="0.9" fill="#2A2C2F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="3.9" y="2.4" width="16.2" height="9.2" rx="0.5" fill="#3A3D41" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="5" y="3" width="4.2" height="1.6" rx="0.8" fill="#1F2124" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="6" y1="3.25" x2="6" y2="4.35" stroke="#4A4D51" stroke-width="0.18" stroke-linecap="round" />
+<line x1="6.8" y1="3.25" x2="6.8" y2="4.35" stroke="#4A4D51" stroke-width="0.18" stroke-linecap="round" />
+<line x1="7.6" y1="3.25" x2="7.6" y2="4.35" stroke="#4A4D51" stroke-width="0.18" stroke-linecap="round" />
+<line x1="8.4" y1="3.25" x2="8.4" y2="4.35" stroke="#4A4D51" stroke-width="0.18" stroke-linecap="round" />
+<rect x="9.2" y="3.5" width="8.6" height="0.6" rx="0.1" fill="#B3B7BA" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="12.4" y="3.25" width="0.9" height="1.1" rx="0.15" fill="#C9CCCE" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M17.8,3.5 L19.0,3.8 L17.8,4.1 Z" fill="#B3B7BA" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="12.0" cy="8.1" rx="6.2" ry="1.7" fill="none" stroke="#1A1A1A" stroke-width="0.18" />
+<ellipse cx="12.0" cy="8.1" rx="6.03" ry="1.53" fill="none" stroke="#1A1A1A" stroke-width="0.18" />
+<ellipse cx="12.0" cy="8.1" rx="5.85" ry="1.4" fill="none" stroke="#1A1A1A" stroke-width="0.18" />
+<ellipse cx="12.0" cy="8.1" rx="5.68" ry="1.23" fill="none" stroke="#1A1A1A" stroke-width="0.18" />
+<ellipse cx="12.0" cy="8.1" rx="5.5" ry="1.1" fill="none" stroke="#1A1A1A" stroke-width="0.18" />
+<ellipse cx="12.0" cy="8.1" rx="5.33" ry="0.93" fill="none" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="8.3" y="5.9" width="0.6" height="4.4" rx="0.1" fill="#7E8286" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="15.4" y="5.9" width="0.6" height="4.4" rx="0.1" fill="#7E8286" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1" y="13" width="1.3" height="4.6" rx="0.45" fill="#2B2D2F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="21.7" y="13" width="1.3" height="4.6" rx="0.45" fill="#2B2D2F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2.2" y="11.2" width="19.6" height="10.3" rx="0.6" fill="#2E3033" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="2.3" y1="12" x2="21.7" y2="12" stroke="#55585C" stroke-width="0.18" stroke-linecap="round" />
+<rect x="3.2" y="12.55" width="17.6" height="6.55" rx="0.3" fill="#45484C" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="4" y="13.25" width="6.4" height="4.25" rx="0.15" fill="#1F2326" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="4.35" y="13.6" width="5.7" height="0.5" fill="#4F8EAD" />
+<rect x="4.45" y="14.5" width="1.1" height="0.4" fill="#7E8A96" />
+<rect x="5.95" y="14.5" width="2.5" height="0.4" fill="#7DB585" />
+<rect x="4.45" y="15.2" width="1.1" height="0.4" fill="#7E8A96" />
+<rect x="5.95" y="15.2" width="1.9" height="0.4" fill="#CDB45A" />
+<rect x="4.45" y="15.9" width="1.1" height="0.4" fill="#7E8A96" />
+<rect x="5.95" y="15.9" width="2.7" height="0.4" fill="#D9DCDE" />
+<rect x="4.45" y="16.6" width="1.1" height="0.4" fill="#7E8A96" />
+<rect x="5.95" y="16.6" width="1.4" height="0.4" fill="#C9806A" />
+<rect x="4.3" y="18" width="5.8" height="0.4" rx="0.1" fill="#1E2023" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="11.25" y="13.25" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="12.75" y="13.25" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="14.25" y="13.25" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="11.25" y="14.6" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="12.75" y="14.6" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="14.25" y="14.6" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="11.25" y="15.95" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="12.75" y="15.95" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="14.25" y="15.95" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="11.25" y="17.3" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="12.75" y="17.3" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="14.25" y="17.3" width="1.2" height="0.95" rx="0.15" fill="#C6C9CB" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="11.45" y="13.45" width="0.8" height="0.18" fill="#6DA56E" />
+<rect x="14.45" y="13.45" width="0.8" height="0.18" fill="#B9504A" />
+<rect x="16.3" y="13.5" width="2.3" height="4.6" fill="#D3DCDF" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="16.35" y="17.25" width="2.2" height="0.85" fill="#A6C0CC" />
+<rect x="16.3" y="13.5" width="2.3" height="4.6" fill="none" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="16.95" y="13.95" width="1" height="2.9" rx="0.2" fill="#F0EEE7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="17.15" y1="14.6" x2="17.75" y2="14.6" stroke="#9A9890" stroke-width="0.18" stroke-linecap="round" />
+<line x1="17.15" y1="15.3" x2="17.75" y2="15.3" stroke="#9A9890" stroke-width="0.18" stroke-linecap="round" />
+<line x1="17.15" y1="16" x2="17.75" y2="16" stroke="#9A9890" stroke-width="0.18" stroke-linecap="round" />
+<rect x="16" y="12.9" width="2.9" height="0.65" rx="0.2" fill="#1E2023" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="16" y="18.05" width="2.9" height="0.65" rx="0.2" fill="#1E2023" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M18.1,8.4 C19.3,9.2 18.9,10.6 18.0,11.6 C17.4,12.2 17.45,12.5 17.45,12.9" fill="none" stroke="#1A1A1A" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round" /><path d="M18.1,8.4 C19.3,9.2 18.9,10.6 18.0,11.6 C17.4,12.2 17.45,12.5 17.45,12.9" fill="none" stroke="#45484C" stroke-width="0.42" stroke-linecap="round" stroke-linejoin="round" />
+<line x1="2.3" y1="19.75" x2="21.7" y2="19.75" stroke="#55585C" stroke-width="0.18" stroke-linecap="round" />
+<rect x="5.6" y="19.3" width="1.6" height="1.55" rx="0.2" fill="#A9ADB0" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="5.95" y1="20.35" x2="6.85" y2="20.35" stroke="#1A1A1A" stroke-width="0.18" stroke-linecap="round" />
+<rect x="16.8" y="19.3" width="1.6" height="1.55" rx="0.2" fill="#A9ADB0" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="17.15" y1="20.35" x2="18.05" y2="20.35" stroke="#1A1A1A" stroke-width="0.18" stroke-linecap="round" />
+</g>
+</g>
+  </g>
+</svg>

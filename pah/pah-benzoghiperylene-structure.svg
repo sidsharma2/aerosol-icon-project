@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-pah_benzoghiperylene_structure" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>Benzo[ghi]perylene structure</title>
+  <desc>Benzo[ghi]perylene (C22H12), skeletal formula with Kekule double bonds, no text. View: 2D structural formula. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: black line. Drawn for the UBC icon library.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>Benzo[ghi]perylene structure</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Benzo[ghi]perylene (C22H12), skeletal formula with Kekule double bonds, no text. View: 2D structural formula. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: black line. Drawn for the UBC icon library.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>Drawn for the UBC icon library.</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>21 PAHs and soot formation</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <path d="M 15.210,10.147 L 12.000,8.294" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.210,10.147 L 15.210,13.853" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 14.468,10.814 L 14.468,13.186" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.210,10.147 L 18.420,8.294" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 12.000,8.294 L 8.790,10.147" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 12.000,8.294 L 12.000,4.587" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 12.741,7.627 L 12.741,5.255" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.790,10.147 L 8.790,13.853" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 9.532,10.814 L 9.532,13.186" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.790,10.147 L 5.580,8.294" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.790,13.853 L 12.000,15.706" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.790,13.853 L 5.580,15.706" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 12.000,15.706 L 15.210,13.853" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 12.000,15.706 L 12.000,19.413" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 11.259,16.373 L 11.259,18.745" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.210,13.853 L 18.420,15.706" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 21.629,10.147 L 18.420,8.294" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 20.681,10.455 L 18.627,9.269" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 21.629,10.147 L 21.629,13.853" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 18.420,8.294 L 18.420,4.587" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 18.420,15.706 L 21.629,13.853" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 18.627,14.731 L 20.681,13.545" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 18.420,4.587 L 15.210,2.734" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.471,4.896 L 15.417,3.710" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.210,2.734 L 12.000,4.587" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 12.000,4.587 L 8.790,2.734" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.790,2.734 L 5.580,4.587" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.583,3.710 L 6.529,4.896" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 5.580,4.587 L 5.580,8.294" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 5.580,8.294 L 2.371,10.147" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 5.373,9.269 L 3.319,10.455" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 2.371,10.147 L 2.371,13.853" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 2.371,13.853 L 5.580,15.706" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 3.319,13.545 L 5.373,14.731" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 5.580,15.706 L 5.580,19.413" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 5.580,19.413 L 8.790,21.266" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 6.529,19.104 L 8.583,20.290" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.790,21.266 L 12.000,19.413" fill="none" stroke="#1A1A1A" stroke-width="0.278" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

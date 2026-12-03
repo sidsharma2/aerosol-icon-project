@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_smps3082r" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>SMPS classifier with long DMA realistic</title>
+  <desc>Realistic drawing of the TSI 3082 electrostatic classifier with 3081 long DMA and neutralizer. Electrostatic classifier with a long DMA column bracketed to its left side and a neutralizer on top, standing for a TSI 3082 with 3081-type long DMA, front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>SMPS classifier with long DMA realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the TSI 3082 electrostatic classifier with 3081 long DMA and neutralizer. Electrostatic classifier with a long DMA column bracketed to its left side and a neutralizer on top, standing for a TSI 3082 with 3081-type long DMA, front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=TSI+3082+3081</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg"><radialGradient id="real-smps3082r-smps3082r-shadow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="0.6" stop-color="#000" stop-opacity="0.12" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient><linearGradient id="real-smps3082r-smps3082r-nut" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#F2F4F5" /><stop offset="0.45" stop-color="#BFC6CB" /><stop offset="1" stop-color="#7E878D" /></linearGradient><radialGradient id="real-smps3082r-smps3082r-tubeend" cx="0.38" cy="0.35" r="0.7"><stop offset="0" stop-color="#F7F8F9" /><stop offset="0.6" stop-color="#C3C9CD" /><stop offset="1" stop-color="#8A9399" /></radialGradient><linearGradient id="real-smps3082r-smps3082r-cyl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C858B" /><stop offset="0.12" stop-color="#C9CFD3" /><stop offset="0.28" stop-color="#FFFFFF" /><stop offset="0.42" stop-color="#E2E6E9" /><stop offset="0.65" stop-color="#AEB5BA" /><stop offset="0.86" stop-color="#8C959B" /><stop offset="1" stop-color="#646C72" /></linearGradient><linearGradient id="real-smps3082r-smps3082r-sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.25" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" /></linearGradient><linearGradient id="real-smps3082r-smps3082r-cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF9F5" /><stop offset="0.35" stop-color="#ECEAE3" /><stop offset="1" stop-color="#CFCBC1" /></linearGradient><linearGradient id="real-smps3082r-smps3082r-slope" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" /><stop offset="1" stop-color="#E4E1D9" /></linearGradient><linearGradient id="real-smps3082r-smps3082r-lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3F7FB" /><stop offset="1" stop-color="#D8E3EE" /></linearGradient><linearGradient id="real-smps3082r-smps3082r-neut" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E979D" /><stop offset="0.25" stop-color="#E9ECEE" /><stop offset="0.45" stop-color="#F7F8F9" /><stop offset="0.75" stop-color="#B4BBC0" /><stop offset="1" stop-color="#7A8288" /></linearGradient><linearGradient id="real-smps3082r-smps3082r-bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3F44" /><stop offset="1" stop-color="#1C1F22" /></linearGradient></defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-smps3082r-smps3082r" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="11.6" cy="22" rx="10.4" ry="0.75" fill="url(#real-smps3082r-smps3082r-shadow)" />
+<rect x="7.4" y="21.4" width="1.6" height="0.6" rx="0.15" fill="#2B2F33" /><rect x="7.4" y="21.4" width="1.6" height="0.15" fill="#5A6066" /><rect x="19.0" y="21.4" width="1.6" height="0.6" rx="0.15" fill="#2B2F33" /><rect x="19.0" y="21.4" width="1.6" height="0.15" fill="#5A6066" />
+<rect x="6.4" y="10.4" width="15" height="11" rx="0.9" fill="url(#real-smps3082r-smps3082r-cab)" stroke="#6E6A62" stroke-width="0.22" />
+<rect x="6.8" y="10.62" width="14.2" height="0.28" rx="0.14" fill="#FFFFFF" opacity="0.75" />
+<rect x="20.55" y="10.9" width="0.6" height="10.2" rx="0.3" fill="#000" opacity="0.08" />
+<rect x="7.0" y="11.15" width="13.8" height="4.55" rx="0.45" fill="url(#real-smps3082r-smps3082r-slope)" stroke="#B3AEA4" stroke-width="0.15" />
+<line x1="7.1" y1="15.8" x2="20.7" y2="15.8" stroke="#8C877D" stroke-width="0.14" />
+<line x1="7.1" y1="15.96" x2="20.7" y2="15.96" stroke="#FFFFFF" stroke-width="0.12" opacity="0.8" />
+<rect x="12.2" y="11.6" width="8.2" height="3.6" rx="0.35" fill="url(#real-smps3082r-smps3082r-bezel)" stroke="#111" stroke-width="0.12" />
+<rect x="12.6" y="11.95" width="7.4" height="2.9" rx="0.12" fill="url(#real-smps3082r-smps3082r-lcd)" />
+<rect x="12.6" y="11.95" width="7.4" height="0.45" fill="#1F5FA8" />
+<rect x="12.90" y="14.40" width="0.26" height="0.20" fill="#3E8DDB" />
+<rect x="13.23" y="14.20" width="0.26" height="0.40" fill="#3E8DDB" />
+<rect x="13.56" y="13.92" width="0.26" height="0.68" fill="#3E8DDB" />
+<rect x="13.89" y="13.60" width="0.26" height="1.00" fill="#3E8DDB" />
+<rect x="14.22" y="13.30" width="0.26" height="1.30" fill="#3E8DDB" />
+<rect x="14.55" y="13.10" width="0.26" height="1.50" fill="#3E8DDB" />
+<rect x="14.88" y="13.18" width="0.26" height="1.42" fill="#3E8DDB" />
+<rect x="15.21" y="13.45" width="0.26" height="1.15" fill="#3E8DDB" />
+<rect x="15.54" y="13.75" width="0.26" height="0.85" fill="#3E8DDB" />
+<rect x="15.87" y="14.05" width="0.26" height="0.55" fill="#3E8DDB" />
+<rect x="16.20" y="14.28" width="0.26" height="0.32" fill="#3E8DDB" />
+<rect x="16.53" y="14.44" width="0.26" height="0.16" fill="#3E8DDB" />
+<rect x="17.05" y="12.75" width="2.7" height="0.55" rx="0.08" fill="#9DB3C8" />
+<rect x="17.05" y="13.55" width="2.7" height="0.55" rx="0.08" fill="#E08A2E" />
+<polygon points="12.6,11.95 15.6,11.95 13.8,14.85 12.6,14.85" fill="url(#real-smps3082r-smps3082r-sheen)" />
+<circle cx="8.3" cy="13.5" r="0.55" fill="#D9D6CE" stroke="#7A766D" stroke-width="0.12" />
+<circle cx="8.3" cy="13.5" r="0.3" fill="#3B4045" />
+<circle cx="9.7" cy="13.5" r="0.2" fill="#38C172" />
+<circle cx="10.4" cy="13.5" r="0.2" fill="#8E9499" />
+<rect x="7.6" y="16.75" width="4.6" height="0.27" rx="0.13" fill="#4A4D50" />
+<rect x="7.6" y="17.02" width="4.6" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="7.6" y="17.30" width="4.6" height="0.27" rx="0.13" fill="#4A4D50" />
+<rect x="7.6" y="17.57" width="4.6" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="7.6" y="17.85" width="4.6" height="0.27" rx="0.13" fill="#4A4D50" />
+<rect x="7.6" y="18.12" width="4.6" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="7.6" y="18.40" width="4.6" height="0.27" rx="0.13" fill="#4A4D50" />
+<rect x="7.6" y="18.67" width="4.6" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="7.6" y="18.95" width="4.6" height="0.27" rx="0.13" fill="#4A4D50" />
+<rect x="7.6" y="19.22" width="4.6" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="7.6" y="19.50" width="4.6" height="0.27" rx="0.13" fill="#4A4D50" />
+<rect x="7.6" y="19.77" width="4.6" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<polygon points="15.150,18.400 14.775,19.050 14.025,19.050 13.650,18.400 14.025,17.750 14.775,17.750" fill="url(#real-smps3082r-smps3082r-nut)" stroke="#3E4449" stroke-width="0.15" stroke-linejoin="round" /><circle cx="14.4" cy="18.4" r="0.435" fill="url(#real-smps3082r-smps3082r-tubeend)" stroke="#4A5055" stroke-width="0.12" /><circle cx="14.4" cy="18.4" r="0.225" fill="#1E2124" /><circle cx="14.213" cy="18.175" r="0.105" fill="#FFFFFF" opacity="0.7" />
+<polygon points="17.350,18.400 16.975,19.050 16.225,19.050 15.850,18.400 16.225,17.750 16.975,17.750" fill="url(#real-smps3082r-smps3082r-nut)" stroke="#3E4449" stroke-width="0.15" stroke-linejoin="round" /><circle cx="16.6" cy="18.4" r="0.435" fill="url(#real-smps3082r-smps3082r-tubeend)" stroke="#4A5055" stroke-width="0.12" /><circle cx="16.6" cy="18.4" r="0.225" fill="#1E2124" /><circle cx="16.413" cy="18.175" r="0.105" fill="#FFFFFF" opacity="0.7" />
+<rect x="18.4" y="17.8" width="1.6" height="1.2" rx="0.2" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.1" />
+<rect x="18.65" y="18.0" width="1.1" height="0.35" rx="0.1" fill="#6B7177" />
+<rect x="6.55" y="20.85" width="14.7" height="0.45" rx="0.2" fill="#000" opacity="0.1" />
+<rect x="7.6" y="6.4" width="2.8" height="4.0" rx="0.3" fill="url(#real-smps3082r-smps3082r-neut)" stroke="#4A5156" stroke-width="0.18" />
+<rect x="7.4" y="6.0" width="3.2" height="0.65" rx="0.2" fill="url(#real-smps3082r-smps3082r-neut)" stroke="#4A5156" stroke-width="0.15" />
+<rect x="7.4" y="9.75" width="3.2" height="0.65" rx="0.2" fill="url(#real-smps3082r-smps3082r-neut)" stroke="#4A5156" stroke-width="0.15" />
+<rect x="8.1" y="7.7" width="1.8" height="1.05" rx="0.12" fill="#F2C230" stroke="#8A6A10" stroke-width="0.1" />
+<rect x="8.1" y="7.7" width="1.8" height="0.3" fill="#FFFFFF" opacity="0.35" />
+<path d="M9.0 6.0 L9.0 4.0 C9.0 2.7 8.2 2.27 6.3 2.27" fill="none" stroke="#1E2124" stroke-width="0.5" />
+<path d="M8.87 6.0 L8.87 4.0 C8.87 2.9 8.2 2.4 6.3 2.4" fill="none" stroke="#6B7177" stroke-width="0.12" />
+<path d="M2.7 2.4 C1.8 3.0 1.85 5.0 1.9 8.0 L1.9 19.0 C1.9 20.0 2.4 20.3 3.2 20.3" fill="none" stroke="#1E2124" stroke-width="0.5" />
+<path d="M2.55 2.55 C1.95 3.2 2.0 5.0 2.03 8.0 L2.03 19.0" fill="none" stroke="#6B7177" stroke-width="0.12" />
+<rect x="4.9" y="11.6" width="1.6" height="0.9" fill="url(#real-smps3082r-smps3082r-nut)" stroke="#4A5156" stroke-width="0.12" />
+<rect x="4.9" y="18.0" width="1.6" height="0.9" fill="url(#real-smps3082r-smps3082r-nut)" stroke="#4A5156" stroke-width="0.12" />
+<rect x="3.0" y="2.6" width="2.2" height="17.2" fill="url(#real-smps3082r-smps3082r-cyl)" stroke="#4A5156" stroke-width="0.18" />
+<rect x="2.85" y="11.45" width="2.5" height="1.2" rx="0.15" fill="url(#real-smps3082r-smps3082r-cyl)" stroke="#4A5156" stroke-width="0.12" />
+<line x1="2.95" y1="12.05" x2="5.25" y2="12.05" stroke="#6F777D" stroke-width="0.08" />
+<rect x="2.85" y="17.85" width="2.5" height="1.2" rx="0.15" fill="url(#real-smps3082r-smps3082r-cyl)" stroke="#4A5156" stroke-width="0.12" />
+<line x1="2.95" y1="18.45" x2="5.25" y2="18.45" stroke="#6F777D" stroke-width="0.08" />
+<rect x="2.85" y="4.0" width="2.5" height="0.4" rx="0.1" fill="url(#real-smps3082r-smps3082r-cyl)" stroke="#4A5156" stroke-width="0.12" />
+<rect x="2.5" y="1.75" width="3.2" height="1.05" rx="0.25" fill="url(#real-smps3082r-smps3082r-cyl)" stroke="#4A5156" stroke-width="0.18" />
+<rect x="3.7" y="1.0" width="0.8" height="0.8" fill="url(#real-smps3082r-smps3082r-cyl)" stroke="#4A5156" stroke-width="0.12" />
+<rect x="5.65" y="2.0" width="0.7" height="0.55" fill="url(#real-smps3082r-smps3082r-nut)" stroke="#4A5156" stroke-width="0.1" />
+<rect x="2.6" y="19.7" width="3.0" height="0.8" rx="0.2" fill="url(#real-smps3082r-smps3082r-nut)" stroke="#4A5156" stroke-width="0.15" />
+<rect x="3.75" y="20.45" width="0.7" height="0.75" fill="url(#real-smps3082r-smps3082r-cyl)" stroke="#4A5156" stroke-width="0.1" />
+<rect x="5.2" y="16.6" width="0.75" height="0.75" rx="0.15" fill="#3A3F44" stroke="#1A1A1A" stroke-width="0.08" />
+<rect x="5.28" y="16.68" width="0.55" height="0.15" fill="#FFFFFF" opacity="0.3" />
+<rect x="3.52" y="2.9" width="0.22" height="16.7" fill="#FFFFFF" opacity="0.55" />
+</g>
+</g>
+  </g>
+</svg>

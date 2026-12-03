@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_cpcr" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>CPC realistic</title>
+  <desc>Realistic drawing of the TSI 3756/3750-type condensation particle counter. Condensation particle counter standing for a TSI 3756/3750-type CPC, front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>CPC realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the TSI 3756/3750-type condensation particle counter. Condensation particle counter standing for a TSI 3756/3750-type CPC, front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=TSI+3756+CPC</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg"><radialGradient id="real-cpcr-cpcr-shadow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="0.6" stop-color="#000" stop-opacity="0.12" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient><linearGradient id="real-cpcr-cpcr-nut" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#F2F4F5" /><stop offset="0.45" stop-color="#BFC6CB" /><stop offset="1" stop-color="#7E878D" /></linearGradient><radialGradient id="real-cpcr-cpcr-tubeend" cx="0.38" cy="0.35" r="0.7"><stop offset="0" stop-color="#F7F8F9" /><stop offset="0.6" stop-color="#C3C9CD" /><stop offset="1" stop-color="#8A9399" /></radialGradient><linearGradient id="real-cpcr-cpcr-cyl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C858B" /><stop offset="0.12" stop-color="#C9CFD3" /><stop offset="0.28" stop-color="#FFFFFF" /><stop offset="0.42" stop-color="#E2E6E9" /><stop offset="0.65" stop-color="#AEB5BA" /><stop offset="0.86" stop-color="#8C959B" /><stop offset="1" stop-color="#646C72" /></linearGradient><linearGradient id="real-cpcr-cpcr-sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.25" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" /></linearGradient><linearGradient id="real-cpcr-cpcr-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFAF7" /><stop offset="0.4" stop-color="#ECEAE4" /><stop offset="1" stop-color="#D2CEC5" /></linearGradient><linearGradient id="real-cpcr-cpcr-recess" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22262A" /><stop offset="0.15" stop-color="#3A3F44" /><stop offset="1" stop-color="#2C3034" /></linearGradient><linearGradient id="real-cpcr-cpcr-lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F2E52" /><stop offset="1" stop-color="#0A1E36" /></linearGradient><linearGradient id="real-cpcr-cpcr-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0" /><stop offset="1" stop-color="#000" stop-opacity="0.14" /></linearGradient></defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-cpcr-cpcr" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="12" cy="22" rx="8.4" ry="0.75" fill="url(#real-cpcr-cpcr-shadow)" />
+<rect x="6.0" y="21.4" width="1.6" height="0.6" rx="0.15" fill="#2B2F33" /><rect x="6.0" y="21.4" width="1.6" height="0.15" fill="#5A6066" /><rect x="16.4" y="21.4" width="1.6" height="0.6" rx="0.15" fill="#2B2F33" /><rect x="16.4" y="21.4" width="1.6" height="0.15" fill="#5A6066" />
+<rect x="10.6" y="6.0" width="2.8" height="0.75" rx="0.25" fill="url(#real-cpcr-cpcr-nut)" stroke="#4A5156" stroke-width="0.14" />
+<rect x="11.45" y="2.9" width="1.1" height="3.2" fill="url(#real-cpcr-cpcr-cyl)" stroke="#4A5156" stroke-width="0.15" />
+<rect x="11.0" y="3.9" width="2.0" height="1.15" rx="0.12" fill="url(#real-cpcr-cpcr-nut)" stroke="#3E4449" stroke-width="0.14" />
+<line x1="11.55" y1="3.95" x2="11.55" y2="5.0" stroke="#7E878D" stroke-width="0.08" />
+<line x1="12.45" y1="3.95" x2="12.45" y2="5.0" stroke="#7E878D" stroke-width="0.08" />
+<rect x="5" y="6.6" width="14" height="14.8" rx="1.4" fill="url(#real-cpcr-cpcr-body)" stroke="#77736B" stroke-width="0.22" />
+<rect x="5.45" y="7.6" width="0.45" height="12.8" rx="0.22" fill="#FFFFFF" opacity="0.55" />
+<rect x="17.3" y="7.2" width="1.55" height="13.6" rx="0.7" fill="url(#real-cpcr-cpcr-side)" />
+<path d="M6.3 6.85 L17.7 6.85" stroke="#FFFFFF" stroke-width="0.3" opacity="0.8" />
+<rect x="6.3" y="8.0" width="11.4" height="6.3" rx="0.7" fill="url(#real-cpcr-cpcr-recess)" stroke="#1A1A1A" stroke-width="0.2" />
+<path d="M6.9 14.42 L17.1 14.42" stroke="#FFFFFF" stroke-width="0.16" opacity="0.85" />
+<rect x="7.4" y="8.85" width="7.2" height="4.6" rx="0.25" fill="#0B0D0F" />
+<rect x="7.7" y="9.1" width="6.6" height="4.1" rx="0.1" fill="url(#real-cpcr-cpcr-lcd)" />
+<rect x="7.7" y="9.1" width="6.6" height="0.55" fill="#2D6CB5" />
+<rect x="8.1" y="10.05" width="3.6" height="1.05" rx="0.1" fill="#EAF3FB" />
+<rect x="11.95" y="10.05" width="1.9" height="0.45" rx="0.08" fill="#46C07A" />
+<rect x="11.95" y="10.65" width="1.9" height="0.45" rx="0.08" fill="#6E8AA8" />
+<polyline points="8.1,12.75 8.7,12.45 9.2,12.6 9.8,12.0 10.4,12.25 11.0,11.75 11.6,12.1 12.2,11.6 12.8,11.9 13.4,11.55 13.9,11.7" fill="none" stroke="#F0A43A" stroke-width="0.16" />
+<line x1="8.1" y1="12.95" x2="13.9" y2="12.95" stroke="#5E7896" stroke-width="0.08" />
+<polygon points="7.7,9.1 10.6,9.1 8.9,13.2 7.7,13.2" fill="url(#real-cpcr-cpcr-sheen)" />
+<circle cx="16.0" cy="9.4" r="0.24" fill="#3BD47A" />
+<circle cx="16.0" cy="10.25" r="0.24" fill="#F2B233" />
+<circle cx="16.0" cy="11.1" r="0.24" fill="#5A6066" />
+<rect x="15.35" y="12.0" width="1.3" height="1.2" rx="0.25" fill="#5A6066" stroke="#111" stroke-width="0.1" />
+<rect x="15.5" y="12.1" width="1.0" height="0.35" rx="0.15" fill="#FFFFFF" opacity="0.25" />
+<line x1="5.2" y1="15.5" x2="18.8" y2="15.5" stroke="#9A958B" stroke-width="0.14" />
+<line x1="5.2" y1="15.65" x2="18.8" y2="15.65" stroke="#FFFFFF" stroke-width="0.12" opacity="0.8" />
+<polygon points="8.000,17.000 7.700,17.520 7.100,17.520 6.800,17.000 7.100,16.480 7.700,16.480" fill="url(#real-cpcr-cpcr-nut)" stroke="#3E4449" stroke-width="0.15" stroke-linejoin="round" /><circle cx="7.4" cy="17.0" r="0.348" fill="url(#real-cpcr-cpcr-tubeend)" stroke="#4A5055" stroke-width="0.12" /><circle cx="7.4" cy="17.0" r="0.180" fill="#1E2124" /><circle cx="7.250" cy="16.820" r="0.084" fill="#FFFFFF" opacity="0.7" />
+<polygon points="9.800,17.000 9.500,17.520 8.900,17.520 8.600,17.000 8.900,16.480 9.500,16.480" fill="url(#real-cpcr-cpcr-nut)" stroke="#3E4449" stroke-width="0.15" stroke-linejoin="round" /><circle cx="9.2" cy="17.0" r="0.348" fill="url(#real-cpcr-cpcr-tubeend)" stroke="#4A5055" stroke-width="0.12" /><circle cx="9.2" cy="17.0" r="0.180" fill="#1E2124" /><circle cx="9.050" cy="16.820" r="0.084" fill="#FFFFFF" opacity="0.7" />
+<circle cx="16.5" cy="17.0" r="0.55" fill="#E9E6DF" stroke="#77736B" stroke-width="0.12" />
+<circle cx="16.5" cy="17.0" r="0.25" fill="#2F75C9" />
+<rect x="7.0" y="18.35" width="10.0" height="0.28" rx="0.14" fill="#4A4D50" />
+<rect x="7.0" y="18.63" width="10.0" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="7.0" y="18.90" width="10.0" height="0.28" rx="0.14" fill="#4A4D50" />
+<rect x="7.0" y="19.18" width="10.0" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="7.0" y="19.45" width="10.0" height="0.28" rx="0.14" fill="#4A4D50" />
+<rect x="7.0" y="19.73" width="10.0" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="7.0" y="20.00" width="10.0" height="0.28" rx="0.14" fill="#4A4D50" />
+<rect x="7.0" y="20.28" width="10.0" height="0.08" fill="#FFFFFF" opacity="0.7" />
+<rect x="5.2" y="20.75" width="13.6" height="0.5" rx="0.25" fill="#000" opacity="0.08" />
+</g>
+</g>
+  </g>
+</svg>

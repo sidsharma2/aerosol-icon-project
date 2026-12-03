@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_partector2r" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>Partector 2-type monitor realistic</title>
+  <desc>Realistic drawing of the naneos Partector 2 hand-held nanoparticle monitor. Handheld lung-deposited surface area and number monitor, stands for the naneos Partector 2, front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>Partector 2-type monitor realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the naneos Partector 2 hand-held nanoparticle monitor. Handheld lung-deposited surface area and number monitor, stands for the naneos Partector 2, front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=naneos+Partector+2</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg">
+<linearGradient id="real-partector2r-partector2r-body" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3E4248" /><stop offset="0.1" stop-color="#30343A" /><stop offset="0.45" stop-color="#22252A" /><stop offset="0.85" stop-color="#17191C" /><stop offset="1" stop-color="#0D0E10" /></linearGradient>
+<linearGradient id="real-partector2r-partector2r-cap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A7F85" /><stop offset="0.5" stop-color="#5C6167" /><stop offset="1" stop-color="#3A3E43" /></linearGradient>
+<linearGradient id="real-partector2r-partector2r-face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24272B" /><stop offset="1" stop-color="#1A1C1F" /></linearGradient>
+<linearGradient id="real-partector2r-partector2r-lcd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A9D3EF" /><stop offset="1" stop-color="#6AAEDF" /></linearGradient>
+<linearGradient id="real-partector2r-partector2r-key" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AA0A6" /><stop offset="1" stop-color="#60666C" /></linearGradient>
+<linearGradient id="real-partector2r-partector2r-stl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E969C" /><stop offset="0.18" stop-color="#C3C9CD" /><stop offset="0.38" stop-color="#F4F6F7" /><stop offset="0.62" stop-color="#D5DADD" /><stop offset="0.86" stop-color="#A3AAB0" /><stop offset="1" stop-color="#7D858B" /></linearGradient>
+<linearGradient id="real-partector2r-partector2r-sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" /></linearGradient>
+<linearGradient id="real-partector2r-partector2r-grl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0D0F" /><stop offset="1" stop-color="#1E2125" /></linearGradient>
+<clipPath id="real-partector2r-partector2r-cb"><rect x="7.2" y="4.6" width="9.6" height="16.8" rx="1.5" fill="#000" /></clipPath>
+<radialGradient id="real-partector2r-partector2r-sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient>
+</defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-partector2r-partector2r" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="12" cy="22" rx="6.4" ry="0.75" fill="url(#real-partector2r-partector2r-sh)" />
+<rect x="10.75" y="1.4" width="1.3" height="3.4" rx="0.2" fill="url(#real-partector2r-partector2r-stl)" stroke="#4A5157" stroke-width="0.15" />
+<rect x="10.45" y="3.5" width="1.9" height="1.3" rx="0.2" fill="url(#real-partector2r-partector2r-stl)" stroke="#4A5157" stroke-width="0.15" />
+<line x1="10.6" y1="4.1" x2="12.2" y2="4.1" stroke="#7D858B" stroke-width="0.12" />
+<ellipse cx="11.4" cy="1.45" rx="0.48" ry="0.14" fill="#3A4045" />
+<rect x="13.4" y="3.1" width="0.9" height="1.7" rx="0.15" fill="url(#real-partector2r-partector2r-stl)" stroke="#4A5157" stroke-width="0.15" />
+<rect x="8" y="21.2" width="1.4" height="0.8" rx="0.2" fill="#101113" />
+<rect x="14.6" y="21.2" width="1.4" height="0.8" rx="0.2" fill="#101113" />
+<rect x="7.2" y="4.6" width="9.6" height="16.8" rx="1.5" fill="url(#real-partector2r-partector2r-body)" stroke="#0A0B0C" stroke-width="0.22" />
+<g clip-path="url(#real-partector2r-partector2r-cb)">
+<rect x="7.2" y="4.6" width="9.6" height="1.5" fill="url(#real-partector2r-partector2r-cap)" />
+<line x1="7.2" y1="6.1" x2="16.8" y2="6.1" stroke="#0E0F11" stroke-width="0.12" />
+<rect x="7.55" y="6.4" width="0.35" height="14.2" fill="#FFFFFF" opacity="0.1" />
+<rect x="16.2" y="6.4" width="0.4" height="14.6" fill="#000000" opacity="0.35" />
+</g>
+<rect x="7.6" y="4.85" width="8.8" height="0.35" rx="0.17" fill="#FFFFFF" opacity="0.22" />
+<rect x="8.05" y="6.55" width="7.9" height="14.1" rx="0.8" fill="url(#real-partector2r-partector2r-face)" stroke="#0B0C0D" stroke-width="0.14" />
+<rect x="8.6" y="7.1" width="6.8" height="4.7" rx="0.5" fill="#0E1012" stroke="#000" stroke-width="0.12" />
+<rect x="9.1" y="7.6" width="5.8" height="3.7" rx="0.15" fill="url(#real-partector2r-partector2r-lcd)" />
+<rect x="9.4" y="7.85" width="5.2" height="0.35" fill="#2C5A86" opacity="0.55" />
+<rect x="9.5" y="8.55" width="1" height="1" fill="#1E3F66" />
+<rect x="10.7" y="8.55" width="1" height="1" fill="#1E3F66" />
+<rect x="11.9" y="8.55" width="1" height="1" fill="#1E3F66" />
+<rect x="13.2" y="8.95" width="1.3" height="0.55" fill="#2C5A86" />
+<path d="M9.5 10.85 L10.3 10.4 L10.9 10.65 L11.6 9.95 L12.3 10.5 L13.0 10.2 L13.7 10.6 L14.5 10.0" fill="none" stroke="#1E3F66" stroke-width="0.17" />
+<path d="M9.1 7.6 H12.6 L10.4 11.3 H9.1 Z" fill="url(#real-partector2r-partector2r-sheen)" />
+<rect x="9.23" y="12.75" width="1.44" height="1.44" rx="0.28" fill="#0A0B0C" />
+<rect x="9.3" y="12.62" width="1.3" height="1.3" rx="0.22" fill="url(#real-partector2r-partector2r-key)" stroke="#2E3236" stroke-width="0.1" />
+<rect x="9.5" y="12.72" width="0.9" height="0.18" rx="0.08" fill="#FFFFFF" opacity="0.35" />
+<rect x="11.28" y="12.75" width="1.44" height="1.44" rx="0.28" fill="#0A0B0C" />
+<rect x="11.35" y="12.62" width="1.3" height="1.3" rx="0.22" fill="url(#real-partector2r-partector2r-key)" stroke="#2E3236" stroke-width="0.1" />
+<rect x="11.55" y="12.72" width="0.9" height="0.18" rx="0.08" fill="#FFFFFF" opacity="0.35" />
+<rect x="13.33" y="12.75" width="1.44" height="1.44" rx="0.28" fill="#0A0B0C" />
+<rect x="13.4" y="12.62" width="1.3" height="1.3" rx="0.22" fill="url(#real-partector2r-partector2r-key)" stroke="#2E3236" stroke-width="0.1" />
+<rect x="13.6" y="12.72" width="0.9" height="0.18" rx="0.08" fill="#FFFFFF" opacity="0.35" />
+<circle cx="14.95" cy="15.1" r="0.28" fill="#3FCB6A" stroke="#0B0C0D" stroke-width="0.08" />
+<circle cx="14.88" cy="15.02" r="0.09" fill="#D8FFE3" />
+<line x1="8.9" y1="15.4" x2="13.4" y2="15.4" stroke="#3A3E43" stroke-width="0.12" />
+<rect x="8.8" y="17.6" width="6.4" height="2.2" rx="0.55" fill="url(#real-partector2r-partector2r-grl)" stroke="#08090A" stroke-width="0.14" />
+<line x1="9.35" y1="18.1" x2="14.65" y2="18.1" stroke="#3C4045" stroke-width="0.14" />
+<line x1="9.35" y1="18.55" x2="14.65" y2="18.55" stroke="#3C4045" stroke-width="0.14" />
+<line x1="9.35" y1="19" x2="14.65" y2="19" stroke="#3C4045" stroke-width="0.14" />
+<line x1="9.35" y1="19.45" x2="14.65" y2="19.45" stroke="#3C4045" stroke-width="0.14" />
+<line x1="8.95" y1="19.9" x2="15.05" y2="19.9" stroke="#4A4F55" stroke-width="0.1" />
+</g>
+</g>
+  </g>
+</svg>

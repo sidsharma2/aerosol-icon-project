@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-arch_keithley2750r" width="48mm" height="24mm"
+     viewBox="0 0 48 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>Keithley 2750-type DAQ archival</title>
+  <desc>Flat archival 2D drawing of the Keithley 2750 multimeter and data-acquisition system. Keithley 2750-type 2U multimeter and data-acquisition switch system on rack ears with bow handles, warm-grey panel, VFD, keys and input jacks, flat front elevation. View: front elevation, flat archival 2D. Artboard 48 x 24 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>Keithley 2750-type DAQ archival</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Flat archival 2D drawing of the Keithley 2750 multimeter and data-acquisition system. Keithley 2750-type 2U multimeter and data-acquisition switch system on rack ears with bow handles, warm-grey panel, VFD, keys and input jacks, flat front elevation. View: front elevation, flat archival 2D. Artboard 48 x 24 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=Keithley+2750</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>16 Instruments (archival 2D)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><g xmlns="http://www.w3.org/2000/svg" id="arch-keithley2750r-keithley2750ra">
+<rect x="6" y="21.4" width="2.2" height="0.6" rx="0.1" fill="#3C3E40" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="39.8" y="21.4" width="2.2" height="0.6" rx="0.1" fill="#3C3E40" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1" y="13.026" width="2.4" height="8.474" rx="0.25" fill="#BDB8A9" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1.88" y="13.376" width="0.64" height="0.36" rx="0.18" fill="#4A4C4E" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1.88" y="20.79" width="0.64" height="0.36" rx="0.18" fill="#4A4C4E" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1.78" y="14.176" width="0.84" height="6.174" rx="0.42" fill="#2B2D2F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="44.6" y="13.026" width="2.4" height="8.474" rx="0.25" fill="#BDB8A9" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="45.48" y="13.376" width="0.64" height="0.36" rx="0.18" fill="#4A4C4E" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="45.48" y="20.79" width="0.64" height="0.36" rx="0.18" fill="#4A4C4E" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="45.38" y="14.176" width="0.84" height="6.174" rx="0.42" fill="#2B2D2F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="3.4" y="13.026" width="41.2" height="8.474" rx="0.1" fill="#CDC8B9" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="3.5" y1="13.576" x2="44.5" y2="13.576" stroke="#9C9789" stroke-width="0.18" stroke-linecap="round" />
+<rect x="6.3" y="14.05" width="15.6" height="3.8" rx="0.15" fill="#1E2124" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="7" y="15.45" width="0.55" height="0.22" fill="#79A99F" />
+<rect x="7.85" y="14.75" width="0.78" height="1.45" rx="0.06" fill="#79A99F" />
+<rect x="8.97" y="14.75" width="0.78" height="1.45" rx="0.06" fill="#79A99F" />
+<rect x="10.09" y="14.75" width="0.78" height="1.45" rx="0.06" fill="#79A99F" />
+<rect x="11.21" y="14.75" width="0.78" height="1.45" rx="0.06" fill="#79A99F" />
+<rect x="12.33" y="14.75" width="0.78" height="1.45" rx="0.06" fill="#79A99F" />
+<rect x="13.45" y="14.75" width="0.78" height="1.45" rx="0.06" fill="#79A99F" />
+<rect x="14.57" y="14.75" width="0.78" height="1.45" rx="0.06" fill="#79A99F" />
+<rect x="15.85" y="15.95" width="0.18" height="0.25" fill="#79A99F" />
+<rect x="16.6" y="15.2" width="0.75" height="1" rx="0.06" fill="#79A99F" />
+<rect x="17.55" y="15.2" width="0.75" height="1" rx="0.06" fill="#79A99F" />
+<rect x="7.05" y="16.95" width="0.6" height="0.3" fill="#4E7069" />
+<rect x="8.1" y="16.95" width="0.6" height="0.3" fill="#4E7069" />
+<rect x="9.15" y="16.95" width="0.9" height="0.3" fill="#4E7069" />
+<rect x="10.2" y="16.95" width="0.6" height="0.3" fill="#4E7069" />
+<rect x="11.25" y="16.95" width="0.6" height="0.3" fill="#4E7069" />
+<rect x="12.3" y="16.95" width="0.6" height="0.3" fill="#4E7069" />
+<rect x="13.35" y="16.95" width="0.9" height="0.3" fill="#4E7069" />
+<rect x="14.4" y="16.95" width="0.6" height="0.3" fill="#4E7069" />
+<rect x="15.45" y="16.95" width="0.6" height="0.3" fill="#4E7069" />
+<rect x="22.2" y="14.55" width="0.75" height="0.2" fill="#6F6B60" />
+<rect x="22.2" y="15.15" width="0.75" height="0.2" fill="#6F6B60" />
+<rect x="22.2" y="15.75" width="0.75" height="0.2" fill="#6F6B60" />
+<rect x="22.2" y="16.35" width="0.75" height="0.2" fill="#6F6B60" />
+<rect x="22.2" y="16.95" width="0.75" height="0.2" fill="#6F6B60" />
+<circle cx="8.8" cy="18.75" r="0.42" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="10.13" cy="18.75" r="0.42" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="11.99" cy="18.75" r="0.42" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="13.29" cy="18.75" r="0.42" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="15.08" cy="18.75" r="0.42" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="16.34" cy="18.75" r="0.42" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="18.21" cy="18.75" r="0.42" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="19.47" cy="18.75" r="0.42" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="8.45" y="19.65" width="1.1" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="9.75" y="19.65" width="1.1" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="8.45" y="20.6" width="1.1" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="9.75" y="20.6" width="1.1" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="11.6" y="19.65" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="12.875" y="19.65" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="11.6" y="20.6" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="12.875" y="20.6" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="14.7" y="19.65" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="15.975" y="19.65" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="14.7" y="20.6" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="15.975" y="20.6" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="17.75" y="19.65" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="19.025" y="19.65" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="17.75" y="20.6" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="19.025" y="20.6" width="1.075" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="6.95" cy="18.8" r="0.24" fill="#6F96A6" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="6.95" cy="19.85" r="0.24" fill="#3A3D40" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="7.05" cy="20.85" r="0.3" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="21.6,18.05 21.95,18.55 21.25,18.55" fill="#CDC8B9" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="20.95" y="19.15" width="1.3" height="0.5" rx="0.25" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<polygon points="21.6,20.75 21.95,20.25 21.25,20.25" fill="#CDC8B9" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="25.6" y="17.35" width="9.8" height="0.4" fill="#4A4740" />
+<rect x="29.1" y="18.05" width="3.5" height="0.28" fill="#6F6B60" />
+<circle cx="41.45" cy="14.85" r="0.56" fill="#A9473F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="41.45" cy="14.85" r="0.2" fill="#1A1A1A" />
+<circle cx="43.2" cy="14.85" r="0.56" fill="#A9473F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="43.2" cy="14.85" r="0.2" fill="#1A1A1A" />
+<circle cx="41.45" cy="16.4" r="0.56" fill="#2B2D2F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="41.45" cy="16.4" r="0.2" fill="#6A6D70" />
+<circle cx="43.2" cy="16.4" r="0.56" fill="#2B2D2F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="43.2" cy="16.4" r="0.2" fill="#6A6D70" />
+<circle cx="43.2" cy="18" r="0.56" fill="#E2D9C1" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="43.2" cy="18" r="0.2" fill="#1A1A1A" />
+<circle cx="43.2" cy="19.6" r="0.56" fill="#2B2D2F" stroke="#1A1A1A" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="43.2" cy="19.6" r="0.2" fill="#6A6D70" />
+<circle cx="41.45" cy="18.05" r="0.42" fill="#E4E1D7" stroke="#1A1A1A" stroke-width="0.18" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="41.2" y1="18.05" x2="41.7" y2="18.05" stroke="#1A1A1A" stroke-width="0.18" stroke-linecap="round" />
+</g>
+</g>
+  </g>
+</svg>

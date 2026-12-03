@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_matrixmgr" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>FTIR gas analyser realistic</title>
+  <desc>Realistic drawing of the Bruker MATRIX-MG FTIR gas analyser with heated gas cell. FTIR multi-gas analyser with an insulated heated gas cell and heated line, stands for the Bruker MATRIX-MG, front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>FTIR gas analyser realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the Bruker MATRIX-MG FTIR gas analyser with heated gas cell. FTIR multi-gas analyser with an insulated heated gas cell and heated line, stands for the Bruker MATRIX-MG, front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=Bruker+MATRIX-MG5</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg">
+<linearGradient id="real-matrixmgr-matrixmgr-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C8CA0" /><stop offset="0.08" stop-color="#66768A" /><stop offset="0.6" stop-color="#536276" /><stop offset="1" stop-color="#3F4B5B" /></linearGradient>
+<linearGradient id="real-matrixmgr-matrixmgr-pan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A5564" /><stop offset="1" stop-color="#353E4A" /></linearGradient>
+<linearGradient id="real-matrixmgr-matrixmgr-vent" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E7D90" /><stop offset="1" stop-color="#56657A" /></linearGradient>
+<linearGradient id="real-matrixmgr-matrixmgr-lcd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B9DDF4" /><stop offset="1" stop-color="#7DBBE6" /></linearGradient>
+<linearGradient id="real-matrixmgr-matrixmgr-cream" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B9AA88" /><stop offset="0.15" stop-color="#DCCFB2" /><stop offset="0.38" stop-color="#F6EFDF" /><stop offset="0.62" stop-color="#EADFC6" /><stop offset="0.85" stop-color="#CBBB97" /><stop offset="1" stop-color="#A99872" /></linearGradient>
+<linearGradient id="real-matrixmgr-matrixmgr-stl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E969C" /><stop offset="0.18" stop-color="#C3C9CD" /><stop offset="0.38" stop-color="#F4F6F7" /><stop offset="0.62" stop-color="#D5DADD" /><stop offset="0.86" stop-color="#A3AAB0" /><stop offset="1" stop-color="#7D858B" /></linearGradient>
+<linearGradient id="real-matrixmgr-matrixmgr-hose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A4D51" /><stop offset="1" stop-color="#111213" /></linearGradient>
+<linearGradient id="real-matrixmgr-matrixmgr-sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.3" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" /></linearGradient>
+<radialGradient id="real-matrixmgr-matrixmgr-sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient>
+</defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-matrixmgr-matrixmgr" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="11.8" cy="22" rx="10.4" ry="0.8" fill="url(#real-matrixmgr-matrixmgr-sh)" />
+<rect x="8.9" y="21.2" width="1.5" height="0.8" rx="0.2" fill="#1E242B" />
+<rect x="18.7" y="21.2" width="1.5" height="0.8" rx="0.2" fill="#1E242B" />
+<rect x="7.8" y="5.6" width="13.4" height="15.8" rx="0.7" fill="url(#real-matrixmgr-matrixmgr-box)" stroke="#222932" stroke-width="0.22" />
+<rect x="8.2" y="5.8" width="12.6" height="0.3" rx="0.15" fill="#FFFFFF" opacity="0.25" />
+<rect x="8.45" y="6.35" width="12.1" height="14.5" rx="0.45" fill="url(#real-matrixmgr-matrixmgr-pan)" stroke="#232A33" stroke-width="0.15" />
+<rect x="9" y="6.95" width="11" height="2.2" rx="0.35" fill="url(#real-matrixmgr-matrixmgr-vent)" stroke="#2A323C" stroke-width="0.12" />
+<rect x="9.55" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="10.3" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="11.05" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="11.8" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="12.55" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="13.3" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="14.05" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="14.8" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="15.55" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="16.3" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="17.05" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="17.8" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="18.55" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="19.3" y="7.35" width="0.32" height="1.4" rx="0.12" fill="#1F262E" />
+<rect x="14.55" y="10.4" width="5.1" height="3.95" rx="0.35" fill="#16191D" stroke="#0B0D10" stroke-width="0.12" />
+<rect x="14.95" y="10.8" width="4.3" height="3.15" rx="0.1" fill="url(#real-matrixmgr-matrixmgr-lcd)" />
+<rect x="14.95" y="10.8" width="4.3" height="0.4" fill="#2D5F8E" opacity="0.6" />
+<path d="M15.2 11.75 L15.9 11.8 L16.2 13.3 L16.45 11.85 L17.0 11.9 L17.25 12.8 L17.5 11.9 L18.05 11.95 L18.25 13.55 L18.5 12.0 L19.05 12.05" fill="none" stroke="#1E3F66" stroke-width="0.14" />
+<path d="M14.95 10.8 H17.4 L15.6 13.95 H14.95 Z" fill="url(#real-matrixmgr-matrixmgr-sheen)" />
+<circle cx="9.6" cy="10.9" r="0.27" fill="#45D06F" stroke="#11151A" stroke-width="0.08" />
+<circle cx="10.5" cy="10.9" r="0.27" fill="#F0B43C" stroke="#11151A" stroke-width="0.08" />
+<rect x="9.25" y="12.1" width="1.7" height="1.1" rx="0.2" fill="#20262D" stroke="#11151A" stroke-width="0.1" />
+<rect x="9.45" y="12.25" width="0.7" height="0.8" rx="0.12" fill="#9BA3AB" />
+<rect x="9.3" y="16" width="10.4" height="0.42" rx="0.2" fill="#1D232A" />
+<line x1="9.5" y1="16.52" x2="19.5" y2="16.52" stroke="#7F8DA0" stroke-width="0.1" opacity="0.7" />
+<rect x="9.3" y="16.85" width="10.4" height="0.42" rx="0.2" fill="#1D232A" />
+<line x1="9.5" y1="17.37" x2="19.5" y2="17.37" stroke="#7F8DA0" stroke-width="0.1" opacity="0.7" />
+<rect x="9.3" y="17.7" width="10.4" height="0.42" rx="0.2" fill="#1D232A" />
+<line x1="9.5" y1="18.22" x2="19.5" y2="18.22" stroke="#7F8DA0" stroke-width="0.1" opacity="0.7" />
+<rect x="9.3" y="18.55" width="10.4" height="0.42" rx="0.2" fill="#1D232A" />
+<line x1="9.5" y1="19.07" x2="19.5" y2="19.07" stroke="#7F8DA0" stroke-width="0.1" opacity="0.7" />
+<circle cx="8.95" cy="19.95" r="0.22" fill="#9AA3AC" stroke="#2A323C" stroke-width="0.08" />
+<circle cx="20.05" cy="19.95" r="0.22" fill="#9AA3AC" stroke="#2A323C" stroke-width="0.08" />
+<rect x="6.9" y="10.6" width="1.15" height="1.1" rx="0.1" fill="url(#real-matrixmgr-matrixmgr-stl)" stroke="#4A5157" stroke-width="0.12" />
+<rect x="6.9" y="16" width="1.15" height="1.1" rx="0.1" fill="url(#real-matrixmgr-matrixmgr-stl)" stroke="#4A5157" stroke-width="0.12" />
+<path d="M4.5 7.0 C4.5 4.2 3.4 3.0 1.35 3.0" fill="none" stroke="#101112" stroke-width="1.15" stroke-linecap="butt" />
+<path d="M4.25 6.6 C4.2 4.3 3.3 3.25 1.35 3.25" fill="none" stroke="#5A5E63" stroke-width="0.18" stroke-linecap="butt" opacity="0.8" />
+<ellipse cx="1.4" cy="3" rx="0.2" ry="0.57" fill="#2A2C2E" stroke="#000" stroke-width="0.08" />
+<rect x="3.8" y="6" width="1.4" height="0.9" rx="0.15" fill="url(#real-matrixmgr-matrixmgr-hose)" stroke="#000" stroke-width="0.1" />
+<rect x="4.15" y="6.9" width="0.7" height="1.6" fill="url(#real-matrixmgr-matrixmgr-stl)" stroke="#4A5157" stroke-width="0.12" />
+<rect x="3.55" y="7.5" width="1.9" height="1.1" rx="0.12" fill="url(#real-matrixmgr-matrixmgr-stl)" stroke="#4A5157" stroke-width="0.14" />
+<line x1="4.15" y1="7.5" x2="4.15" y2="8.6" stroke="#7D858B" stroke-width="0.1" />
+<line x1="4.85" y1="7.5" x2="4.85" y2="8.6" stroke="#7D858B" stroke-width="0.1" />
+<rect x="4.15" y="19.4" width="0.7" height="1.4" fill="url(#real-matrixmgr-matrixmgr-stl)" stroke="#4A5157" stroke-width="0.12" />
+<rect x="3.55" y="19.2" width="1.9" height="1.1" rx="0.12" fill="url(#real-matrixmgr-matrixmgr-stl)" stroke="#4A5157" stroke-width="0.14" />
+<line x1="4.15" y1="19.2" x2="4.15" y2="20.3" stroke="#7D858B" stroke-width="0.1" />
+<line x1="4.85" y1="19.2" x2="4.85" y2="20.3" stroke="#7D858B" stroke-width="0.1" />
+<rect x="2.3" y="8.5" width="4.4" height="1.15" rx="0.25" fill="url(#real-matrixmgr-matrixmgr-stl)" stroke="#4A5157" stroke-width="0.15" />
+<rect x="2.3" y="18.25" width="4.4" height="1.15" rx="0.25" fill="url(#real-matrixmgr-matrixmgr-stl)" stroke="#4A5157" stroke-width="0.15" />
+<rect x="1.55" y="9.35" width="5.9" height="9.1" rx="1.3" fill="url(#real-matrixmgr-matrixmgr-cream)" stroke="#8C7C5C" stroke-width="0.2" />
+<line x1="1.75" y1="11.15" x2="7.25" y2="11.15" stroke="#B3A27E" stroke-width="0.14" />
+<line x1="1.8" y1="11.3" x2="7.2" y2="11.3" stroke="#FFFDF6" stroke-width="0.08" opacity="0.8" />
+<line x1="1.75" y1="12.95" x2="7.25" y2="12.95" stroke="#B3A27E" stroke-width="0.14" />
+<line x1="1.8" y1="13.1" x2="7.2" y2="13.1" stroke="#FFFDF6" stroke-width="0.08" opacity="0.8" />
+<line x1="1.75" y1="14.75" x2="7.25" y2="14.75" stroke="#B3A27E" stroke-width="0.14" />
+<line x1="1.8" y1="14.9" x2="7.2" y2="14.9" stroke="#FFFDF6" stroke-width="0.08" opacity="0.8" />
+<line x1="1.75" y1="16.55" x2="7.25" y2="16.55" stroke="#B3A27E" stroke-width="0.14" />
+<line x1="1.8" y1="16.7" x2="7.2" y2="16.7" stroke="#FFFDF6" stroke-width="0.08" opacity="0.8" />
+<rect x="2.15" y="9.7" width="0.35" height="8.4" rx="0.17" fill="#FFFFFF" opacity="0.3" />
+<circle cx="6.3" cy="13.85" r="0.28" fill="#C9CED2" stroke="#4A5157" stroke-width="0.08" />
+</g>
+</g>
+  </g>
+</svg>

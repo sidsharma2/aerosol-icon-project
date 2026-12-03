@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-arch_di1000r" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>DI-1000-type diluter archival</title>
+  <desc>Flat archival 2D drawing of the Dekati DI-1000 ejector diluter. Stainless ejector diluter with Swagelok-type end fittings and a dilution air port, stands for the Dekati DI-1000, side elevation. View: front elevation, flat archival 2D. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>DI-1000-type diluter archival</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Flat archival 2D drawing of the Dekati DI-1000 ejector diluter. Stainless ejector diluter with Swagelok-type end fittings and a dilution air port, stands for the Dekati DI-1000, side elevation. View: front elevation, flat archival 2D. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=Dekati+DI-1000</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>16 Instruments (archival 2D)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><g xmlns="http://www.w3.org/2000/svg" id="arch-di1000r-di1000ra" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="5.65" y="13.4" width="0.7" height="1.1" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="5.2" y="14.5" width="1.6" height="1.05" rx="0.15" fill="#B2B7BC" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="5.6" y1="14.65" x2="5.6" y2="15.4" stroke="#1A1A1A" stroke-width="0.18" />
+    <line x1="6.4" y1="14.65" x2="6.4" y2="15.4" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="5.45" y="15.55" width="1.1" height="0.95" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="17.25" y="13.4" width="0.7" height="1.1" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="16.8" y="14.5" width="1.6" height="1.05" rx="0.15" fill="#B2B7BC" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="17.2" y1="14.65" x2="17.2" y2="15.4" stroke="#1A1A1A" stroke-width="0.18" />
+    <line x1="18" y1="14.65" x2="18" y2="15.4" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="17.05" y="15.55" width="1.1" height="0.95" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="1.2" y="17.85" width="1.3" height="1.1" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="2.5" y="17.35" width="1.1" height="2.1" rx="0.15" fill="#B2B7BC" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="2.65" y1="17.875" x2="3.45" y2="17.875" stroke="#1A1A1A" stroke-width="0.18" />
+    <line x1="2.65" y1="18.925" x2="3.45" y2="18.925" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="3.6" y="17.6" width="0.8" height="1.6" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="4.4" y="16.4" width="3.3" height="4" rx="0.2" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.3" />
+    <rect x="7.7" y="15.5" width="6.6" height="5.8" rx="0.2" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="8.4" y1="15.5" x2="8.4" y2="21.3" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="14.6" y="14.15" width="0.8" height="0.65" fill="#B2B7BC" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="14.2" y="14.8" width="0.8" height="7.2" rx="0.15" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.3" />
+    <rect x="15" y="14.8" width="0.8" height="7.2" rx="0.15" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.3" />
+    <rect x="15.8" y="16.4" width="3.6" height="4" rx="0.2" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.3" />
+    <rect x="19.4" y="17.6" width="0.8" height="1.6" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="20.2" y="17.35" width="1.1" height="2.1" rx="0.15" fill="#B2B7BC" stroke="#1A1A1A" stroke-width="0.3" />
+    <line x1="20.35" y1="17.875" x2="21.15" y2="17.875" stroke="#1A1A1A" stroke-width="0.18" />
+    <line x1="20.35" y1="18.925" x2="21.15" y2="18.925" stroke="#1A1A1A" stroke-width="0.18" />
+    <rect x="21.3" y="17.85" width="1.5" height="1.1" fill="#C6CACE" stroke="#1A1A1A" stroke-width="0.18" />
+  </g>
+</g>
+  </g>
+</svg>

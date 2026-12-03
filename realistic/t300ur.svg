@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_t300ur" width="48mm" height="24mm"
+     viewBox="0 0 48 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>T300U-type CO analyser realistic</title>
+  <desc>Realistic drawing of the Teledyne API T300U CO analyser (rack unit). Teledyne API T300U-type gas-filter-correlation CO analyser, black rack chassis with royal-blue moulded bezels and a touch screen, flat front elevation. View: front elevation, realistic shading. Artboard 48 x 24 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>T300U-type CO analyser realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the Teledyne API T300U CO analyser (rack unit). Teledyne API T300U-type gas-filter-correlation CO analyser, black rack chassis with royal-blue moulded bezels and a touch screen, flat front elevation. View: front elevation, realistic shading. Artboard 48 x 24 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>lab photograph, CAD/Instruments and Test Setup/Pictures/IMG_2783</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg">
+<radialGradient id="real-t300ur-t300ur-shadow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="0.6" stop-color="#000" stop-opacity="0.12" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient>
+<radialGradient id="real-t300ur-t300ur-screw" cx="0.35" cy="0.3" r="0.75"><stop offset="0" stop-color="#FFFFFF" /><stop offset="0.45" stop-color="#C9CED1" /><stop offset="1" stop-color="#7C8388" /></radialGradient>
+<linearGradient id="real-t300ur-t300ur-chassis" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3D41" /><stop offset="0.04" stop-color="#1D1F22" /><stop offset="0.96" stop-color="#141517" /><stop offset="1" stop-color="#050506" /></linearGradient>
+<linearGradient id="real-t300ur-t300ur-recess" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E3134" /><stop offset="0.12" stop-color="#4C5055" /><stop offset="1" stop-color="#5A5E63" /></linearGradient>
+<linearGradient id="real-t300ur-t300ur-blue" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#4A86EE" /><stop offset="0.25" stop-color="#2563D6" /><stop offset="0.75" stop-color="#1C55C4" /><stop offset="1" stop-color="#1544A2" /></linearGradient>
+<linearGradient id="real-t300ur-t300ur-pocket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#163F96" /><stop offset="0.3" stop-color="#1D54BE" /><stop offset="1" stop-color="#2862D2" /></linearGradient>
+<linearGradient id="real-t300ur-t300ur-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4046" /><stop offset="1" stop-color="#1A1D20" /></linearGradient>
+<linearGradient id="real-t300ur-t300ur-sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04" /></linearGradient>
+<linearGradient id="real-t300ur-t300ur-plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D68D8" /><stop offset="1" stop-color="#1B4FB6" /></linearGradient>
+</defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-t300ur-t300ur" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="24" cy="22" rx="22.5" ry="1" fill="url(#real-t300ur-t300ur-shadow)" />
+<rect x="5" y="21.1" width="3" height="0.9" rx="0.3" fill="#1B1C1E" />
+<rect x="40" y="21.1" width="3" height="0.9" rx="0.3" fill="#1B1C1E" />
+<rect x="2" y="3.4" width="44" height="18" rx="0.45" fill="url(#real-t300ur-t300ur-chassis)" stroke="#000000" stroke-width="0.2" />
+<line x1="2.5" y1="3.62" x2="45.5" y2="3.62" stroke="#7A7F85" stroke-width="0.12" opacity="0.8" />
+<rect x="2.478" y="3.981" width="42.804" height="16.79" rx="0.2" fill="url(#real-t300ur-t300ur-recess)" stroke="#0E0F10" stroke-width="0.12" />
+<path d="M2.383,4.126 L11.565,4.126 L14.674,7.223 L14.674,16.9 L11.804,20.481 L2.383,20.481 Z" fill="url(#real-t300ur-t300ur-blue)" stroke="#0F2F78" stroke-width="0.2" />
+<path d="M2.765,4.465 L11.422,4.465 L14.291,7.368 L14.291,16.755 L11.613,20.094 L2.765,20.094 Z" fill="none" stroke="#9DC0FF" stroke-width="0.14" opacity="0.55" />
+<path d="M8.457,7.852 L12.043,7.852 L13.622,9.981 L13.622,15.206 L12.043,17.335 L8.457,17.335 Z" fill="url(#real-t300ur-t300ur-pocket)" stroke="#123A8A" stroke-width="0.14" />
+<path d="M8.457,17.335 L12.043,17.335 L13.622,15.206 L13.622,9.981" fill="none" stroke="#7FAAF5" stroke-width="0.12" opacity="0.7" />
+<path d="M17.878,4.465 L42.078,4.465 L45.283,7.61 L45.283,17.771 L42.317,21.061 L17.878,21.061 L14.961,18.013 L14.961,7.465 Z" fill="url(#real-t300ur-t300ur-blue)" stroke="#0F2F78" stroke-width="0.2" />
+<path d="M18.022,4.803 L41.935,4.803 L44.9,7.755 L44.9,17.626 L42.174,20.674 L18.022,20.674 L15.343,17.868 L15.343,7.61 Z" fill="none" stroke="#9DC0FF" stroke-width="0.14" opacity="0.55" />
+<path d="M18.5,8.094 L20.748,8.094 L20.748,17.335 L18.5,17.335 L17.017,15.69 L17.017,9.69 Z" fill="url(#real-t300ur-t300ur-pocket)" stroke="#123A8A" stroke-width="0.14" />
+<rect x="18.785" y="11.092" width="0.77" height="1.358" rx="0.06" fill="#BFC6CC" />
+<rect x="18.915" y="11.222" width="0.51" height="1.098" rx="0.04" fill="#0D0F11" />
+<rect x="18.955" y="11.262" width="0.234" height="1.018" rx="0.02" fill="#F0F2F3" />
+<rect x="18.785" y="13.221" width="0.77" height="1.358" rx="0.06" fill="#BFC6CC" />
+<rect x="18.915" y="13.351" width="0.51" height="1.098" rx="0.04" fill="#0D0F11" />
+<rect x="18.955" y="13.391" width="0.234" height="1.018" rx="0.02" fill="#F0F2F3" />
+<path d="M39.113,8.094 L41.504,8.094 L43.13,9.787 L43.13,15.69 L41.504,17.335 L39.113,17.335 Z" fill="url(#real-t300ur-t300ur-pocket)" stroke="#123A8A" stroke-width="0.14" />
+<rect x="40.357" y="11.916" width="1.53" height="2.613" rx="0.12" fill="#0B0C0D" stroke="#000000" stroke-width="0.08" />
+<rect x="40.537" y="12.096" width="1.17" height="1.156" rx="0.08" fill="#3A3E42" />
+<circle cx="41.122" cy="13.876" r="0.13" fill="none" stroke="#D8DDE0" stroke-width="0.06" />
+<rect x="22.087" y="8.239" width="16.261" height="9.435" rx="0.25" fill="#1A4DB4" stroke="#0F2F78" stroke-width="0.12" />
+<rect x="22.47" y="8.577" width="15.496" height="8.758" rx="0.12" fill="#0B0C0E" />
+<rect x="22.72" y="8.827" width="14.996" height="8.258" rx="0.08" fill="url(#real-t300ur-t300ur-glass)" />
+<rect x="23.02" y="9.127" width="14.396" height="0.8" rx="0.08" fill="#3C7FD9" opacity="0.85" />
+<rect x="23.22" y="10.327" width="5.6" height="2" rx="0.12" fill="#E9F1F7" opacity="0.9" />
+<rect x="29.22" y="10.327" width="7.996" height="0.85" rx="0.08" fill="#6C8FB0" opacity="0.8" />
+<rect x="29.22" y="11.477" width="7.996" height="0.85" rx="0.08" fill="#6C8FB0" opacity="0.6" />
+<path d="M23.22,14.927 L24.72,14.227 L26.12,14.627 L27.72,13.427 L29.32,13.927 L31.12,13.127 L32.72,13.627 L37.215,13.227" fill="none" stroke="#7FE0A0" stroke-width="0.14" />
+<rect x="23.27" y="15.735" width="3.349" height="0.95" rx="0.1" fill="#2F5F9E" opacity="0.9" />
+<rect x="26.768" y="15.735" width="3.349" height="0.95" rx="0.1" fill="#2F5F9E" opacity="0.9" />
+<rect x="30.267" y="15.735" width="3.349" height="0.95" rx="0.1" fill="#2F5F9E" opacity="0.9" />
+<rect x="33.766" y="15.735" width="3.349" height="0.95" rx="0.1" fill="#2F5F9E" opacity="0.9" />
+<path d="M22.72,8.827 L29.22,8.827 L25.92,17.085 L22.72,17.085 Z" fill="url(#real-t300ur-t300ur-sheen)" />
+<rect x="23.043" y="18.448" width="13.487" height="1.79" rx="0.895" fill="url(#real-t300ur-t300ur-plate)" stroke="#0F2F78" stroke-width="0.12" />
+<line x1="23.443" y1="18.568" x2="36.13" y2="18.568" stroke="#8DB4FA" stroke-width="0.08" opacity="0.7" />
+</g>
+</g>
+  </g>
+</svg>

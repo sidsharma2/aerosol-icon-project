@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_li850r" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>LI-850-type NDIR realistic</title>
+  <desc>Realistic drawing of the LI-COR LI-850 CO2/H2O analyser. LI-COR LI-850-type NDIR CO2/H2O gas analyser in a white enclosure with blue label panel, LCD and bottom-edge connectors, flat front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>LI-850-type NDIR realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the LI-COR LI-850 CO2/H2O analyser. LI-COR LI-850-type NDIR CO2/H2O gas analyser in a white enclosure with blue label panel, LCD and bottom-edge connectors, flat front elevation. View: front elevation, realistic shading. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>lab photograph, CAD/Instruments and Test Setup/Pictures/IMG_2779</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg">
+<radialGradient id="real-li850r-li850r-shadow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="0.6" stop-color="#000" stop-opacity="0.12" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient>
+<radialGradient id="real-li850r-li850r-screw" cx="0.35" cy="0.3" r="0.75"><stop offset="0" stop-color="#FFFFFF" /><stop offset="0.45" stop-color="#C9CED1" /><stop offset="1" stop-color="#7C8388" /></radialGradient>
+<linearGradient id="real-li850r-li850r-face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBFBFA" /><stop offset="0.55" stop-color="#EEF0EE" /><stop offset="1" stop-color="#DCDFDD" /></linearGradient>
+<linearGradient id="real-li850r-li850r-skirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F5F3" /><stop offset="0.5" stop-color="#E3E6E4" /><stop offset="1" stop-color="#CDD1CF" /></linearGradient>
+<linearGradient id="real-li850r-li850r-base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ECEEEB" /><stop offset="0.55" stop-color="#DDE0DD" /><stop offset="1" stop-color="#C2C6C4" /></linearGradient>
+<linearGradient id="real-li850r-li850r-blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3584E6" /><stop offset="0.45" stop-color="#1866CC" /><stop offset="1" stop-color="#0F4FA6" /></linearGradient>
+<linearGradient id="real-li850r-li850r-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A343A" /><stop offset="1" stop-color="#0F1417" /></linearGradient>
+<linearGradient id="real-li850r-li850r-sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.24" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04" /></linearGradient>
+<radialGradient id="real-li850r-li850r-hole" cx="0.6" cy="0.65" r="0.7"><stop offset="0" stop-color="#F2F3F2" /><stop offset="0.6" stop-color="#CDD1D0" /><stop offset="1" stop-color="#A3A9AB" /></radialGradient>
+<linearGradient id="real-li850r-li850r-nut" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E969B" /><stop offset="0.3" stop-color="#F1F3F4" /><stop offset="0.55" stop-color="#B8BFC3" /><stop offset="1" stop-color="#6F777C" /></linearGradient>
+<linearGradient id="real-li850r-li850r-tblk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ED38A" /><stop offset="0.45" stop-color="#45B256" /><stop offset="1" stop-color="#2A8A3C" /></linearGradient>
+<linearGradient id="real-li850r-li850r-dsub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1E5E7" /><stop offset="0.5" stop-color="#AEB5B9" /><stop offset="1" stop-color="#8A9297" /></linearGradient>
+<radialGradient id="real-li850r-li850r-ledon" cx="0.4" cy="0.35" r="0.6"><stop offset="0" stop-color="#D9FFD9" /><stop offset="0.5" stop-color="#45D65A" /><stop offset="1" stop-color="#1E8A2E" /></radialGradient>
+<radialGradient id="real-li850r-li850r-ledoff" cx="0.4" cy="0.35" r="0.6"><stop offset="0" stop-color="#EDEFEF" /><stop offset="0.6" stop-color="#B9BEC0" /><stop offset="1" stop-color="#80878A" /></radialGradient>
+<radialGradient id="real-li850r-li850r-tube" cx="0.4" cy="0.4" r="0.6"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9" /><stop offset="0.7" stop-color="#DDE6EA" stop-opacity="0.7" /><stop offset="1" stop-color="#9FB0B8" stop-opacity="0.9" /></radialGradient>
+</defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-li850r-li850r" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="12" cy="22" rx="11.2" ry="0.95" fill="url(#real-li850r-li850r-shadow)" />
+<rect x="3" y="21.2" width="2.4" height="0.8" rx="0.25" fill="#2B2E31" />
+<rect x="18.6" y="21.2" width="2.4" height="0.8" rx="0.25" fill="#2B2E31" />
+<rect x="1.85" y="16.4" width="20.3" height="5" rx="0.55" fill="url(#real-li850r-li850r-base)" stroke="#7D8387" stroke-width="0.2" />
+<line x1="2.3" y1="16.75" x2="21.7" y2="16.75" stroke="#FFFFFF" stroke-width="0.12" opacity="0.7" />
+<rect x="1.5" y="14.7" width="21" height="1.9" rx="0.5" fill="url(#real-li850r-li850r-skirt)" stroke="#7D8387" stroke-width="0.2" />
+<line x1="1.9" y1="16.6" x2="22.1" y2="16.6" stroke="#5E6468" stroke-width="0.14" />
+<rect x="1.6" y="3" width="20.8" height="12.2" rx="1" fill="url(#real-li850r-li850r-face)" stroke="#7D8387" stroke-width="0.22" />
+<path d="M2.4,14.85 L21.6,14.85" fill="none" stroke="#B9BEBF" stroke-width="0.14" />
+<path d="M2.6,3.35 L21.4,3.35" fill="none" stroke="#FFFFFF" stroke-width="0.16" opacity="0.9" />
+<path d="M2.25,5.0 Q2.25,3.65 3.6,3.65 L13.9,3.65 L8.15,14.25 L3.6,14.25 Q2.25,14.25 2.25,12.9 Z" fill="url(#real-li850r-li850r-blue)" />
+<path d="M13.9,3.65 L14.35,3.65 L8.75,14.25 L8.15,14.25 Z" fill="#36BCA6" />
+<rect x="4.4" y="4.75" width="3.6" height="0.75" rx="0.15" fill="#FFFFFF" opacity="0.95" />
+<rect x="4.4" y="5.85" width="5.6" height="0.35" rx="0.1" fill="#FFFFFF" opacity="0.85" />
+<rect x="3.3" y="7.05" width="0.95" height="3.15" rx="0.25" fill="#E9ECEC" stroke="#9AA2A6" stroke-width="0.1" />
+<circle cx="3.775" cy="7.5" r="0.27" fill="url(#real-li850r-li850r-ledon)" stroke="#5D6569" stroke-width="0.06" />
+<rect x="4.6" y="7.39" width="1.5" height="0.22" rx="0.1" fill="#FFFFFF" opacity="0.75" />
+<circle cx="3.775" cy="8.25" r="0.27" fill="url(#real-li850r-li850r-ledoff)" stroke="#5D6569" stroke-width="0.06" />
+<rect x="4.6" y="8.14" width="1.35" height="0.22" rx="0.1" fill="#FFFFFF" opacity="0.75" />
+<circle cx="3.775" cy="9" r="0.27" fill="url(#real-li850r-li850r-ledoff)" stroke="#5D6569" stroke-width="0.06" />
+<rect x="4.6" y="8.89" width="1.2" height="0.22" rx="0.1" fill="#FFFFFF" opacity="0.75" />
+<circle cx="3.775" cy="9.75" r="0.27" fill="url(#real-li850r-li850r-ledoff)" stroke="#5D6569" stroke-width="0.06" />
+<rect x="4.6" y="9.64" width="1.05" height="0.22" rx="0.1" fill="#FFFFFF" opacity="0.75" />
+<rect x="3.3" y="12" width="3.3" height="0.7" rx="0.12" fill="#FFFFFF" opacity="0.9" />
+<rect x="13.1" y="4.35" width="7.7" height="5" rx="0.4" fill="#3E464B" stroke="#2A3034" stroke-width="0.12" />
+<rect x="13.35" y="4.6" width="7.2" height="4.5" rx="0.3" fill="url(#real-li850r-li850r-glass)" />
+<rect x="13.85" y="5.1" width="1.5" height="0.3" rx="0.08" fill="#7FB7C8" opacity="0.8" />
+<rect x="13.85" y="5.75" width="4" height="1.05" rx="0.12" fill="#BFE3EA" opacity="0.9" />
+<rect x="18.3" y="6.2" width="1.7" height="0.55" rx="0.1" fill="#8FB9C4" opacity="0.8" />
+<rect x="13.85" y="7.35" width="3.4" height="1.05" rx="0.12" fill="#BFE3EA" opacity="0.8" />
+<rect x="18.3" y="7.8" width="1.7" height="0.55" rx="0.1" fill="#8FB9C4" opacity="0.7" />
+<path d="M13.35,4.6 L17.5,4.6 L15.1,9.1 L13.35,9.1 Z" fill="url(#real-li850r-li850r-sheen)" />
+<line x1="15.2" y1="10.2" x2="20.9" y2="10.2" stroke="#7C8387" stroke-width="0.1" />
+<rect x="15.2" y="10.7" width="2" height="0.22" rx="0.08" fill="#9BA2A5" />
+<rect x="18.3" y="10.7" width="1.9" height="0.22" rx="0.08" fill="#9BA2A5" />
+<rect x="15.2" y="11.4" width="2" height="0.22" rx="0.08" fill="#9BA2A5" />
+<rect x="18.3" y="11.4" width="1.9" height="0.22" rx="0.08" fill="#9BA2A5" />
+<rect x="15.2" y="12.1" width="2" height="0.22" rx="0.08" fill="#9BA2A5" />
+<rect x="18.3" y="12.1" width="1.9" height="0.22" rx="0.08" fill="#9BA2A5" />
+<rect x="15.2" y="12.8" width="2" height="0.22" rx="0.08" fill="#9BA2A5" />
+<rect x="18.3" y="12.8" width="1.9" height="0.22" rx="0.08" fill="#9BA2A5" />
+<circle cx="2.45" cy="3.85" r="0.42" fill="url(#real-li850r-li850r-hole)" stroke="#8F969A" stroke-width="0.08" />
+<circle cx="21.55" cy="3.85" r="0.42" fill="url(#real-li850r-li850r-hole)" stroke="#8F969A" stroke-width="0.08" />
+<circle cx="2.45" cy="14.35" r="0.42" fill="url(#real-li850r-li850r-hole)" stroke="#8F969A" stroke-width="0.08" />
+<circle cx="21.55" cy="14.35" r="0.42" fill="url(#real-li850r-li850r-hole)" stroke="#8F969A" stroke-width="0.08" />
+<circle cx="12.6" cy="3.55" r="0.3" fill="url(#real-li850r-li850r-hole)" stroke="#8F969A" stroke-width="0.08" />
+<circle cx="11.4" cy="14.55" r="0.3" fill="url(#real-li850r-li850r-hole)" stroke="#8F969A" stroke-width="0.08" />
+<rect x="2.6" y="18.25" width="3.2" height="1.6" rx="0.25" fill="url(#real-li850r-li850r-dsub)" stroke="#5F676C" stroke-width="0.1" />
+<path d="M3.45,18.6 L4.95,18.6 L4.75,19.5 L3.65,19.5 Z" fill="#3A4146" stroke="#24292C" stroke-width="0.08" />
+<circle cx="3" cy="19.05" r="0.22" fill="#6A7277" stroke="#3C4246" stroke-width="0.06" />
+<circle cx="5.4" cy="19.05" r="0.22" fill="#6A7277" stroke="#3C4246" stroke-width="0.06" />
+<circle cx="3.7" cy="18.88" r="0.055" fill="#D7C27A" />
+<circle cx="3.95" cy="18.88" r="0.055" fill="#D7C27A" />
+<circle cx="4.2" cy="18.88" r="0.055" fill="#D7C27A" />
+<circle cx="4.45" cy="18.88" r="0.055" fill="#D7C27A" />
+<circle cx="4.7" cy="18.88" r="0.055" fill="#D7C27A" />
+<circle cx="3.83" cy="19.2" r="0.055" fill="#D7C27A" />
+<circle cx="4.08" cy="19.2" r="0.055" fill="#D7C27A" />
+<circle cx="4.33" cy="19.2" r="0.055" fill="#D7C27A" />
+<circle cx="4.58" cy="19.2" r="0.055" fill="#D7C27A" />
+<rect x="6.35" y="18.4" width="1.3" height="1.3" rx="0.12" fill="#C9CED1" stroke="#5F676C" stroke-width="0.1" />
+<rect x="6.55" y="18.6" width="0.9" height="0.9" rx="0.08" fill="#1E2225" />
+<rect x="6.78" y="18.82" width="0.44" height="0.38" rx="0.05" fill="#E5E8EA" />
+<polygon points="10.6,19.05 10.1,19.916 9.1,19.916 8.6,19.05 9.1,18.184 10.1,18.184" fill="url(#real-li850r-li850r-nut)" stroke="#565E63" stroke-width="0.1" />
+<circle cx="9.6" cy="19.05" r="0.66" fill="#A8B0B5" stroke="#5C6469" stroke-width="0.08" />
+<circle cx="9.6" cy="19.05" r="0.66" fill="none" stroke="#7B8388" stroke-width="0.06" stroke-dasharray="0.12 0.1" />
+<circle cx="9.6" cy="19.05" r="0.44" fill="url(#real-li850r-li850r-tube)" stroke="#8AA0A9" stroke-width="0.07" />
+<circle cx="9.6" cy="19.05" r="0.2" fill="#C9D5DA" stroke="#93A6AE" stroke-width="0.05" />
+<polygon points="14,19.05 13.5,19.916 12.5,19.916 12,19.05 12.5,18.184 13.5,18.184" fill="url(#real-li850r-li850r-nut)" stroke="#565E63" stroke-width="0.1" />
+<circle cx="13" cy="19.05" r="0.66" fill="#A8B0B5" stroke="#5C6469" stroke-width="0.08" />
+<circle cx="13" cy="19.05" r="0.66" fill="none" stroke="#7B8388" stroke-width="0.06" stroke-dasharray="0.12 0.1" />
+<circle cx="13" cy="19.05" r="0.44" fill="url(#real-li850r-li850r-tube)" stroke="#8AA0A9" stroke-width="0.07" />
+<circle cx="13" cy="19.05" r="0.2" fill="#C9D5DA" stroke="#93A6AE" stroke-width="0.05" />
+<circle cx="15" cy="19.05" r="0.62" fill="#2A2E31" stroke="#121416" stroke-width="0.08" />
+<circle cx="15" cy="19.05" r="0.28" fill="#0B0C0D" />
+<circle cx="15" cy="19.05" r="0.09" fill="#BFC5C8" />
+<rect x="16.15" y="17.85" width="5.45" height="2.5" rx="0.2" fill="url(#real-li850r-li850r-tblk)" stroke="#1F6B2D" stroke-width="0.1" />
+<line x1="16.3" y1="19.05" x2="21.45" y2="19.05" stroke="#22722F" stroke-width="0.08" />
+<circle cx="16.484" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="16.404" y1="18.45" x2="16.564" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="16.364" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="16.852" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="16.772" y1="18.45" x2="16.932" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="16.732" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="17.22" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="17.14" y1="18.45" x2="17.3" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="17.1" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="17.588" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="17.508" y1="18.45" x2="17.668" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="17.468" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="17.955" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="17.875" y1="18.45" x2="18.035" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="17.835" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="18.323" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="18.243" y1="18.45" x2="18.403" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="18.203" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="18.691" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="18.611" y1="18.45" x2="18.771" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="18.571" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="19.059" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="18.979" y1="18.45" x2="19.139" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="18.939" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="19.427" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="19.347" y1="18.45" x2="19.507" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="19.307" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="19.795" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="19.715" y1="18.45" x2="19.875" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="19.675" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="20.163" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="20.083" y1="18.45" x2="20.242" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="20.043" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="20.53" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="20.45" y1="18.45" x2="20.61" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="20.41" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="20.898" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="20.818" y1="18.45" x2="20.978" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="20.778" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<circle cx="21.266" cy="18.45" r="0.14" fill="#B9C9BC" stroke="#3C6E45" stroke-width="0.04" />
+<line x1="21.186" y1="18.45" x2="21.346" y2="18.45" stroke="#47604B" stroke-width="0.04" />
+<rect x="21.146" y="19.35" width="0.24" height="0.42" rx="0.04" fill="#1B4F25" />
+<line x1="16.4" y1="17.98" x2="21.4" y2="17.98" stroke="#C8F0CE" stroke-width="0.08" opacity="0.8" />
+</g>
+</g>
+  </g>
+</svg>

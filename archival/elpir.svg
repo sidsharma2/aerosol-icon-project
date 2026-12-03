@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-arch_elpir" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>ELPI+ archival</title>
+  <desc>Flat archival 2D drawing of the Dekati ELPI+ electrical low-pressure impactor. Electrical low-pressure impactor standing for a Dekati ELPI+-type instrument with its impactor visible behind a side window, front elevation. View: front elevation, flat archival 2D. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>ELPI+ archival</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Flat archival 2D drawing of the Dekati ELPI+ electrical low-pressure impactor. Electrical low-pressure impactor standing for a Dekati ELPI+-type instrument with its impactor visible behind a side window, front elevation. View: front elevation, flat archival 2D. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: product colours, flat. Drawn for the UBC icon library in flat archival 2D after photographs of the lab units and image searches (2026-12-02), in the spirit of T. Sipkens' icons; no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=Dekati+ELPI%2B</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>16 Instruments (archival 2D)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><g xmlns="http://www.w3.org/2000/svg" id="arch-elpir-elpira" stroke-linejoin="round" stroke-linecap="round">
+<rect x="16.3" y="4.9" width="3.6" height="0.9" rx="0.1" fill="#A7ADB1" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="17.65" y="1.3" width="0.9" height="3.7" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="17.1" y="2.525" width="2" height="0.95" rx="0.08" fill="#B9BFC3" stroke="#1A1A1A" stroke-width="0.18" /><line x1="17.767" y1="2.525" x2="17.767" y2="3.475" stroke="#1A1A1A" stroke-width="0.18" /><line x1="18.433" y1="2.525" x2="18.433" y2="3.475" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="2.2" y="5.7" width="19.6" height="15.8" rx="0.7" fill="#45494D" stroke="#1A1A1A" stroke-width="0.3" />
+<rect x="3.2" y="6.8" width="11.4" height="13.7" rx="0.3" fill="#CACDCF" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="4.2" y="7.8" width="6.8" height="5" rx="0.3" fill="#7B3038" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="4.75" y="8.35" width="5.7" height="3.9" fill="#E4E8EA" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="4.75" y="8.35" width="5.7" height="0.5" fill="#4A5560" stroke="none" />
+<rect x="5.2" y="11.4" width="0.42" height="0.5" fill="#6E8AA6" stroke="none" />
+<rect x="5.8" y="10.7" width="0.42" height="1.2" fill="#6E8AA6" stroke="none" />
+<rect x="6.4" y="9.8" width="0.42" height="2.1" fill="#6E8AA6" stroke="none" />
+<rect x="7" y="9.3" width="0.42" height="2.6" fill="#6E8AA6" stroke="none" />
+<rect x="7.6" y="9.7" width="0.42" height="2.2" fill="#6E8AA6" stroke="none" />
+<rect x="8.2" y="10.4" width="0.42" height="1.5" fill="#6E8AA6" stroke="none" />
+<rect x="8.8" y="11" width="0.42" height="0.9" fill="#6E8AA6" stroke="none" />
+<rect x="9.4" y="11.45" width="0.42" height="0.45" fill="#6E8AA6" stroke="none" />
+<line x1="5.1" y1="11.95" x2="10.1" y2="11.95" stroke="#7A8288" stroke-width="0.18" />
+<rect x="4.2" y="14.2" width="2.8" height="2.4" rx="0.2" fill="#2E3236" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="4.55" y="15.55" width="0.8" height="0.6" fill="#6A7075" stroke="none" />
+<rect x="5.75" y="15.55" width="0.9" height="0.6" fill="#6A7075" stroke="none" />
+<circle cx="9.9" cy="15.4" r="0.95" fill="#5B6166" stroke="#1A1A1A" stroke-width="0.18" />
+<circle cx="9.9" cy="15.4" r="0.4" fill="#8A9095" stroke="#1A1A1A" stroke-width="0.18" />
+<circle cx="12.6" cy="14.8" r="0.28" fill="#5FA873" stroke="#1A1A1A" stroke-width="0.18" />
+<circle cx="12.6" cy="16" r="0.28" fill="#6A7075" stroke="#1A1A1A" stroke-width="0.18" />
+<line x1="3.35" y1="18" x2="14.45" y2="18" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="4" y="18.55" width="1.25" height="0.9" rx="0.12" fill="#5B6166" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="5.75" y="18.55" width="1.25" height="0.9" rx="0.12" fill="#5B6166" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="7.5" y="18.55" width="1.25" height="0.9" rx="0.12" fill="#5B6166" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="9.25" y="18.55" width="1.25" height="0.9" rx="0.12" fill="#5B6166" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="11" y="18.55" width="1.25" height="0.9" rx="0.12" fill="#5B6166" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="12.75" y="18.55" width="1.25" height="0.9" rx="0.12" fill="#5B6166" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="15.5" y="6.8" width="5.3" height="13.7" rx="0.3" fill="#2E3236" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="17.75" y="6.8" width="0.7" height="0.8" fill="#A7ADB1" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.4" y="7.55" width="3.4" height="0.8" rx="0.12" fill="#A7ADB1" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="8.4" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="9.15" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="9.9" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="10.65" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="11.4" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="12.15" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="12.9" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="13.65" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="14.4" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="15.15" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="15.9" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="16.65" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="17.4" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.6" y="18.15" width="3" height="0.55" fill="#C3C8CB" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="16.4" y="18.95" width="3.4" height="0.85" rx="0.12" fill="#A7ADB1" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="20" y="7.6" width="0.5" height="12.2" rx="0.2" fill="#7B3038" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="3.4" y="21.5" width="1.6" height="0.5" rx="0.1" fill="#2E3236" stroke="#1A1A1A" stroke-width="0.18" />
+<rect x="19" y="21.5" width="1.6" height="0.5" rx="0.1" fill="#2E3236" stroke="#1A1A1A" stroke-width="0.18" />
+</g>
+</g>
+  </g>
+</svg>

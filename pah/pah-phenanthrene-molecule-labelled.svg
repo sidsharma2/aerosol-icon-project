@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-pah_phenanthrene_molecule_labelled" width="24mm" height="24mm"
+     viewBox="0 0 24 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>Phenanthrene molecule labelled</title>
+  <desc>Phenanthrene (C14H10), flat ball-and-stick molecule with its name and molecular formula. View: 2D molecule, flat. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: carbon #3B4045, hydrogen #F4F6F7. Drawn for the UBC icon library.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>Phenanthrene molecule labelled</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Phenanthrene (C14H10), flat ball-and-stick molecule with its name and molecular formula. View: 2D molecule, flat. Artboard 24 x 24 mm, ground line at y = 22 mm. Variant: standalone. Colours: carbon #3B4045, hydrogen #F4F6F7. Drawn for the UBC icon library.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>Drawn for the UBC icon library.</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>21 PAHs and soot formation</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <path d="M 10.801,9.942 L 8.404,8.558" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 10.801,9.942 L 10.801,12.711" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 10.801,9.942 L 13.199,8.558" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.404,8.558 L 6.006,9.942" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 6.006,9.942 L 6.006,12.711" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 6.006,12.711 L 8.404,14.095" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.404,14.095 L 10.801,12.711" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 10.801,12.711 L 13.199,14.095" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.596,9.942 L 13.199,8.558" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.596,9.942 L 15.596,12.711" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.596,9.942 L 17.994,8.558" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 13.199,8.558 L 13.199,5.789" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 13.199,14.095 L 15.596,12.711" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.994,5.789 L 15.596,4.405" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.994,5.789 L 17.994,8.558" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.596,4.405 L 13.199,5.789" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.404,8.558 L 8.404,6.398" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 6.006,9.942 L 4.136,8.862" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 6.006,12.711 L 4.136,13.790" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 8.404,14.095 L 8.404,16.254" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 13.199,14.095 L 13.199,16.254" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.596,12.711 L 17.466,13.790" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.994,5.789 L 19.864,4.710" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 15.596,4.405 L 15.596,2.246" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 13.199,5.789 L 11.329,4.710" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 17.994,8.558 L 19.864,9.638" fill="none" stroke="#5A6167" stroke-width="0.280" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="8.404" cy="6.398" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="4.136" cy="8.862" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="4.136" cy="13.790" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="8.404" cy="16.254" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="13.199" cy="16.254" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="17.466" cy="13.790" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="19.864" cy="4.710" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="15.596" cy="2.246" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="11.329" cy="4.710" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="19.864" cy="9.638" r="0.554" fill="#F4F6F7" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="10.801" cy="9.942" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="8.404" cy="8.558" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="6.006" cy="9.942" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="6.006" cy="12.711" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="8.404" cy="14.095" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="10.801" cy="12.711" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="15.596" cy="9.942" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="13.199" cy="8.558" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="13.199" cy="14.095" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="15.596" cy="12.711" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="17.994" cy="5.789" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="15.596" cy="4.405" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="13.199" cy="5.789" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="17.994" cy="8.558" r="0.831" fill="#3B4045" stroke="#1A1A1A" stroke-width="0.138" stroke-linejoin="round" stroke-linecap="round"/>
+    <text xml:space="preserve" x="12.000" y="19.600" font-size="1.700" text-anchor="middle" fill="#1A1A1A" font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Times New Roman', serif">Phenanthrene</text>
+    <text xml:space="preserve" x="12.000" y="21.555" font-size="1.530" text-anchor="middle" fill="#4A5056" font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Times New Roman', serif">C<tspan baseline-shift="sub" font-size="70%">14</tspan>H<tspan baseline-shift="sub" font-size="70%">10</tspan></text>
+  </g>
+</svg>

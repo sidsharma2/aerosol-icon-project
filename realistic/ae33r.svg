@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     version="1.1" id="icon-real_ae33r" width="48mm" height="24mm"
+     viewBox="0 0 48 24"
+     font-family="'Latin Modern Roman', 'LM Roman 10', 'CMU Serif', 'Computer Modern Serif', 'Times New Roman', serif" font-size="2.646" fill="#1A1A1A">
+  <title>AE33-type aethalometer realistic</title>
+  <desc>Realistic drawing of the Magee AE33 aethalometer (rack unit). Seven-wavelength filter-tape aethalometer in a black rack case with a touch screen, stands for the Magee Scientific AE33, front elevation. View: front elevation, realistic shading. Artboard 48 x 24 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</desc>
+  <metadata id="metadata">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title>AE33-type aethalometer realistic</dc:title>
+        <dc:creator><cc:Agent><dc:title>Sid Sharma / UBC</dc:title></cc:Agent></dc:creator>
+        <dc:publisher><cc:Agent><dc:title>University of British Columbia, Department of Mechanical Engineering</dc:title></cc:Agent></dc:publisher>
+        <dc:date>2026-10-27</dc:date>
+        <dc:description>Realistic drawing of the Magee AE33 aethalometer (rack unit). Seven-wavelength filter-tape aethalometer in a black rack case with a touch screen, stands for the Magee Scientific AE33, front elevation. View: front elevation, realistic shading. Artboard 48 x 24 mm. Variant: standalone. Colours: product colours. Drawn for the UBC icon library after photographs of the lab units (CAD/Instruments and Test Setup/Pictures) and image searches (2026-12-02); no logos or product text.</dc:description>
+        <dc:language>en</dc:language>
+        <dc:source>https://www.bing.com/images/search?q=Magee+AE33</dc:source>
+        <dc:subject><rdf:Bag><rdf:li>17 Instruments (realistic shaded)</rdf:li></rdf:Bag></dc:subject>
+        <dc:rights><cc:Agent><dc:title>LICENCE PLACEHOLDER: to be set by the author before publication</dc:title></cc:Agent></dc:rights>
+        <cc:license rdf:resource=""/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g id="icon" inkscape:groupmode="layer" inkscape:label="icon">
+    <g transform="translate(0.0000,0.0000) scale(1.000000) translate(-0.0000,-0.0000)"><defs xmlns="http://www.w3.org/2000/svg">
+<linearGradient id="real-ae33r-ae33r-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34383D" /><stop offset="0.06" stop-color="#26292D" /><stop offset="0.7" stop-color="#1B1D20" /><stop offset="1" stop-color="#121315" /></linearGradient>
+<linearGradient id="real-ae33r-ae33r-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A8F95" /><stop offset="0.4" stop-color="#5E6369" /><stop offset="1" stop-color="#3A3E43" /></linearGradient>
+<linearGradient id="real-ae33r-ae33r-ear" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A3E43" /><stop offset="0.5" stop-color="#26292D" /><stop offset="1" stop-color="#16181A" /></linearGradient>
+<linearGradient id="real-ae33r-ae33r-hdl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#16181A" /><stop offset="0.3" stop-color="#4A4F55" /><stop offset="0.55" stop-color="#2C3034" /><stop offset="1" stop-color="#0E0F11" /></linearGradient>
+<linearGradient id="real-ae33r-ae33r-scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F9FA" /><stop offset="1" stop-color="#DDE3E7" /></linearGradient>
+<radialGradient id="real-ae33r-ae33r-knob" cx="0.4" cy="0.38" r="0.62"><stop offset="0" stop-color="#F4F6F7" /><stop offset="0.55" stop-color="#BCC3C8" /><stop offset="1" stop-color="#7D858B" /></radialGradient>
+<linearGradient id="real-ae33r-ae33r-sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.45" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" /></linearGradient>
+<linearGradient id="real-ae33r-ae33r-stl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AEB5BA" /><stop offset="0.16" stop-color="#F4F6F7" /><stop offset="0.34" stop-color="#E3E7EA" /><stop offset="0.6" stop-color="#C3C9CD" /><stop offset="0.84" stop-color="#959DA3" /><stop offset="1" stop-color="#B4BBC0" /></linearGradient>
+<radialGradient id="real-ae33r-ae33r-sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.28" /><stop offset="1" stop-color="#000" stop-opacity="0" /></radialGradient>
+</defs>
+<g xmlns="http://www.w3.org/2000/svg" id="real-ae33r-ae33r" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="24" cy="22" rx="20.5" ry="0.85" fill="url(#real-ae33r-ae33r-sh)" />
+<rect x="8" y="21.1" width="1.8" height="0.9" rx="0.25" fill="#2E3236" />
+<rect x="38.2" y="21.1" width="1.8" height="0.9" rx="0.25" fill="#2E3236" />
+<rect x="3.6" y="4.2" width="40.8" height="17.2" rx="0.6" fill="url(#real-ae33r-ae33r-body)" stroke="#0A0B0C" stroke-width="0.24" />
+<rect x="6.3" y="4.2" width="35.4" height="1.3" fill="url(#real-ae33r-ae33r-top)" />
+<line x1="6.3" y1="5.5" x2="41.7" y2="5.5" stroke="#0E0F11" stroke-width="0.12" />
+<rect x="3.6" y="4.2" width="2.7" height="17.2" rx="0.5" fill="url(#real-ae33r-ae33r-ear)" stroke="#0A0B0C" stroke-width="0.2" />
+<rect x="4.15" y="6.6" width="1.6" height="12.8" rx="0.8" fill="url(#real-ae33r-ae33r-hdl)" stroke="#050506" stroke-width="0.16" />
+<rect x="4.55" y="7.2" width="0.25" height="11.6" rx="0.12" fill="#FFFFFF" opacity="0.18" />
+<circle cx="4.95" cy="5.3" r="0.32" fill="url(#real-ae33r-ae33r-stl)" stroke="#2A2E32" stroke-width="0.08" />
+<line x1="4.75" y1="5.3" x2="5.15" y2="5.3" stroke="#40464B" stroke-width="0.08" />
+<circle cx="4.95" cy="20.3" r="0.32" fill="url(#real-ae33r-ae33r-stl)" stroke="#2A2E32" stroke-width="0.08" />
+<line x1="4.75" y1="20.3" x2="5.15" y2="20.3" stroke="#40464B" stroke-width="0.08" />
+<rect x="41.7" y="4.2" width="2.7" height="17.2" rx="0.5" fill="url(#real-ae33r-ae33r-ear)" stroke="#0A0B0C" stroke-width="0.2" />
+<rect x="42.25" y="6.6" width="1.6" height="12.8" rx="0.8" fill="url(#real-ae33r-ae33r-hdl)" stroke="#050506" stroke-width="0.16" />
+<rect x="42.65" y="7.2" width="0.25" height="11.6" rx="0.12" fill="#FFFFFF" opacity="0.18" />
+<circle cx="43.05" cy="5.3" r="0.32" fill="url(#real-ae33r-ae33r-stl)" stroke="#2A2E32" stroke-width="0.08" />
+<line x1="42.85" y1="5.3" x2="43.25" y2="5.3" stroke="#40464B" stroke-width="0.08" />
+<circle cx="43.05" cy="20.3" r="0.32" fill="url(#real-ae33r-ae33r-stl)" stroke="#2A2E32" stroke-width="0.08" />
+<line x1="42.85" y1="20.3" x2="43.25" y2="20.3" stroke="#40464B" stroke-width="0.08" />
+<rect x="8.2" y="6.4" width="18.2" height="11" rx="0.5" fill="#0B0C0D" stroke="#000" stroke-width="0.12" />
+<rect x="8.8" y="7" width="17" height="9.8" rx="0.15" fill="url(#real-ae33r-ae33r-scr)" />
+<rect x="8.8" y="7" width="17" height="1" fill="#3C4A57" />
+<rect x="9.2" y="7.3" width="1.6" height="0.4" fill="#C9D3DB" />
+<rect x="11.2" y="7.3" width="1" height="0.4" fill="#C9D3DB" />
+<rect x="13.2" y="7.3" width="1" height="0.4" fill="#C9D3DB" />
+<rect x="23.6" y="7.3" width="1.8" height="0.4" fill="#7ED29A" />
+<rect x="9.3" y="8.6" width="4" height="2.1" rx="0.2" fill="#E9EEF2" stroke="#B8C3CC" stroke-width="0.1" />
+<rect x="9.6" y="8.9" width="1" height="1.5" rx="0.1" fill="#4C7FA8" />
+<rect x="10.9" y="9" width="2" height="0.35" fill="#56616B" />
+<rect x="10.9" y="9.65" width="1.4" height="0.3" fill="#8A96A0" />
+<rect x="9.3" y="11.2" width="4" height="2.1" rx="0.2" fill="#E9EEF2" stroke="#B8C3CC" stroke-width="0.1" />
+<rect x="9.6" y="11.5" width="1" height="1.5" rx="0.1" fill="#5B8DB5" />
+<rect x="10.9" y="11.6" width="2" height="0.35" fill="#56616B" />
+<rect x="10.9" y="12.25" width="1.4" height="0.3" fill="#8A96A0" />
+<rect x="9.3" y="13.8" width="4" height="2.1" rx="0.2" fill="#E9EEF2" stroke="#B8C3CC" stroke-width="0.1" />
+<rect x="9.6" y="14.1" width="1" height="1.5" rx="0.1" fill="#6A9AC0" />
+<rect x="10.9" y="14.2" width="2" height="0.35" fill="#56616B" />
+<rect x="10.9" y="14.85" width="1.4" height="0.3" fill="#8A96A0" />
+<rect x="14" y="8.6" width="11.3" height="7.3" rx="0.15" fill="#FFFFFF" stroke="#B8C3CC" stroke-width="0.1" />
+<line x1="14.4" y1="10.4" x2="25" y2="10.4" stroke="#D6DEE4" stroke-width="0.08" />
+<line x1="14.4" y1="12.2" x2="25" y2="12.2" stroke="#D6DEE4" stroke-width="0.08" />
+<line x1="14.4" y1="14" x2="25" y2="14" stroke="#D6DEE4" stroke-width="0.08" />
+<path d="M14.5 14.6 L15.4 14.1 L16.1 14.4 L16.8 12.6 L17.4 13.4 L18.2 13.0 L18.9 11.1 L19.6 12.4 L20.4 12.0 L21.1 13.3 L21.9 12.7 L22.6 10.2 L23.3 11.8 L24.1 11.4 L24.9 12.0" fill="none" stroke="#1F2326" stroke-width="0.2" />
+<path d="M14.5 15.1 L15.4 14.8 L16.1 15.0 L16.8 14.0 L17.4 14.5 L18.2 14.2 L18.9 13.2 L19.6 13.9 L20.4 13.7 L21.1 14.4 L21.9 14.1 L22.6 12.8 L23.3 13.7 L24.1 13.5 L24.9 13.8" fill="none" stroke="#4C7FA8" stroke-width="0.16" />
+<path d="M8.8 7.0 H17.0 L11.6 16.8 H8.8 Z" fill="url(#real-ae33r-ae33r-sheen)" opacity="0.5" />
+<rect x="9.2" y="18.5" width="16.2" height="0.75" rx="0.3" fill="#050506" />
+<line x1="9.5" y1="19.4" x2="25.1" y2="19.4" stroke="#4A4F55" stroke-width="0.12" />
+<circle cx="35.5" cy="10.8" r="2.35" fill="#0B0C0D" />
+<circle cx="35.5" cy="10.8" r="2" fill="url(#real-ae33r-ae33r-knob)" stroke="#3A3F44" stroke-width="0.14" />
+<circle cx="35.5" cy="10.8" r="0.95" fill="#2A2E32" stroke="#16181A" stroke-width="0.1" />
+<circle cx="35.35" cy="10.65" r="0.5" fill="#4A4F55" />
+<circle cx="35.5" cy="15.4" r="0.38" fill="#3FCB6A" stroke="#0B0C0D" stroke-width="0.1" />
+<circle cx="35.4" cy="15.3" r="0.12" fill="#D8FFE3" />
+<rect x="32.7" y="17.9" width="1.6" height="0.9" rx="0.12" fill="#0B0C0D" stroke="#3A3E43" stroke-width="0.1" />
+<rect x="32.95" y="18.15" width="1.1" height="0.4" rx="0.06" fill="#5E646A" />
+<rect x="28.6" y="7.2" width="0.5" height="9" rx="0.25" fill="#0B0C0D" />
+<line x1="28.65" y1="16.35" x2="29.05" y2="16.35" stroke="#4A4F55" stroke-width="0.08" />
+<rect x="29.7" y="7.2" width="0.5" height="9" rx="0.25" fill="#0B0C0D" />
+<line x1="29.75" y1="16.35" x2="30.15" y2="16.35" stroke="#4A4F55" stroke-width="0.08" />
+<rect x="30.8" y="7.2" width="0.5" height="9" rx="0.25" fill="#0B0C0D" />
+<line x1="30.85" y1="16.35" x2="31.25" y2="16.35" stroke="#4A4F55" stroke-width="0.08" />
+<rect x="31.9" y="7.2" width="0.5" height="9" rx="0.25" fill="#0B0C0D" />
+<line x1="31.95" y1="16.35" x2="32.35" y2="16.35" stroke="#4A4F55" stroke-width="0.08" />
+<rect x="36.5" y="17.9" width="3.8" height="0.9" rx="0.3" fill="#0B0C0D" />
+<rect x="4.1" y="4.4" width="39.8" height="0.25" rx="0.12" fill="#FFFFFF" opacity="0.2" />
+</g>
+</g>
+  </g>
+</svg>
